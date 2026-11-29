@@ -26,6 +26,7 @@ export function shell({ title, description, path, body, jsonld, active, scripts 
 <meta name="description" content="${esc(description)}">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="${url}">
+<meta name="google-site-verification" content="A9jklrhwONqLuafUBlEQzgNYJh7_J-CharEShr1am-s">
 <link rel="alternate" type="application/rss+xml" title="Broski Talk Podcast episodes" href="${SITE}/feed.xml">
 <link rel="alternate" type="text/markdown" href="${SITE}${path === "/" ? "/index.md" : path.replace(/\/$/, "") + ".md"}">
 <meta name="ai-summary" content="${esc(description)}">

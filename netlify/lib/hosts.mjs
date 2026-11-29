@@ -16,7 +16,7 @@ export const HOSTS = {
     bio: [
       "He started editing on YouTube at 10 and grew his own channel past 200,000 subscribers. Mark Studios has delivered more than 8,000 video, design and growth projects for creators and brands, with over 4,500 reviews on Fiverr, and he puts AI to work in it every day.",
       "At night he builds software. ArtificialWatch is his AI model release tracker: it checks the AI providers every 60 seconds and alerts you the minute a new model drops.",
-      "On Broski Talk, Mark is the host: he brings the stories, the creator side of AI and the tools he's testing in his own studio.",
+      "On Broski Talk, Mark and Simon are both hosts. Mark brings the stories, the creator side of AI and the tools he's testing in his own studio.",
     ],
     links: [
       { name: "Mark Studios", url: "https://www.markstudios.com", note: "Video editing, design and growth strategy for creators and brands." },
@@ -26,7 +26,7 @@ export const HOSTS = {
     org: { name: "Mark Studios", url: "https://www.markstudios.com" },
   },
   simon: {
-    slug: "simon", name: "Simon Dziak", first: "Simon", role: "Co-host", alt: "Szymon Dziak",
+    slug: "simon", name: "Simon Dziak", first: "Simon", role: "Host", alt: "Szymon Dziak",
     photo: "/assets/hosts/simon-color.webp", photo700: "/assets/hosts/simon-color-700.webp",
     instagram: "https://www.instagram.com/szymondziak/",
     short: "Founder of App369 and Workspace369.",
@@ -165,7 +165,7 @@ ${mark.lede} More: ${SITE}/about/mark/
 
 ${mdLinks(mark.links)}
 
-## Simon Dziak (co-host)
+## Simon Dziak (host)
 ${simon.lede} More: ${SITE}/about/simon/
 
 ${mdLinks(simon.links)}

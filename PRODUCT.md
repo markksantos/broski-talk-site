@@ -7,4 +7,4 @@
 - **Visitor:** someone who saw a clip, the YouTube channel or an IG bio link; founders, creators and operators curious about using AI in their business.
 - **Action (in order):** subscribe on YouTube; get episode 1 by email; follow on Spotify / Apple once the feed exists.
 - **Not yet real (placeholders on the page):** the `@broskitalk` handle (unclaimed), Spotify/Apple links (no RSS yet), the email form (no provider wired), episode titles (working titles taken from the kit thumbnails), launch date (none set).
-- **Never invent:** subscriber counts, download numbers, rankings, sponsors, guest names for the relaunch, a bio for Simon beyond "co-host since 2020" (he supplies it).
+- **Never invent:** subscriber counts, download numbers, rankings, sponsors, guest names for the relaunch, a bio for Simon beyond "host since 2020" (he supplies it). Mark and Simon are both hosts; never call either one the co-host (Szymon, 2026-11-28).

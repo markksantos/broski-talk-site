@@ -7,6 +7,7 @@
 <meta name="description" content="Broski Talk is the AI podcast from Mark Santos and Simon Dziak. AI, tech and business: what we're building, what's working, and what's next.">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://broskitalk.com/">
+<meta name="google-site-verification" content="A9jklrhwONqLuafUBlEQzgNYJh7_J-CharEShr1am-s">
 <link rel="alternate" type="application/rss+xml" title="Broski Talk Podcast episodes" href="https://broskitalk.com/feed.xml">
 <link rel="alternate" type="text/markdown" href="https://broskitalk.com/index.md">
 <meta name="ai-summary" content="Broski Talk is a weekly AI, tech and business podcast on YouTube, hosted by Mark Santos (Mark Studios) and Simon Dziak (App369). Each episode has chapters and a free list of every link mentioned.">
@@ -171,13 +172,13 @@ h2 { font-weight: 800; letter-spacing: -.03em; line-height: 1.02; margin: 0; tex
 .free p { margin: 14px 0 0; color: var(--ink-2); max-width: 44ch; }
 
 /* hosts */
-.hosts { padding: clamp(80px, 10vw, 150px) 0 0; border-top: 1.5px solid var(--line); overflow: hidden; }
+.hosts { padding: clamp(80px, 10vw, 150px) 0 clamp(48px, 6vw, 96px); border-top: 1.5px solid var(--line); overflow: hidden; }
 .hosts h2 { text-align: center; font-size: clamp(40px, 5.4vw, 88px); }
 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 8vw, 160px); margin-top: clamp(40px, 5vw, 72px); }
-.person { position: relative; display: grid; }
+.person { position: relative; display: grid; align-content: start; }
 .person .ph { width: min(100%, 520px); aspect-ratio: 1200 / 1400; justify-self: center; -webkit-mask-image: linear-gradient(#000 70%, transparent 100%); mask-image: linear-gradient(#000 70%, transparent 100%); }
 .person .ph img { width: 100%; height: 100%; object-fit: contain; }
-.person .tag { position: absolute; top: 68%; left: 0; right: 0; text-align: center; }
+.person .tag { position: relative; z-index: 1; margin-top: calc(min(100%, 520px) * -0.3733); text-align: center; }
 .person .tag strong { display: block; font-family: Anton, sans-serif; font-weight: 400; font-size: clamp(36px, 4vw, 64px); line-height: 1; letter-spacing: .01em; text-transform: uppercase; }
 .person .tag span { display: block; margin: 10px auto 0; max-width: 30ch; color: var(--ink-2); font-size: 16px; }
 
@@ -522,7 +523,7 @@ input, select, textarea { font-size: max(16px, 1em); }
         </div>
         <div class="person">
           <div class="ph"><img src="assets/hosts/simon-color.webp" srcset="assets/hosts/simon-color-700.webp 700w, assets/hosts/simon-color.webp 1200w" sizes="(max-width: 900px) 90vw, 40vw" alt="Simon Dziak" loading="lazy"></div>
-          <div class="tag"><strong>Simon Dziak</strong><span>Co-host. Runs <a href="https://app369.com" target="_blank" rel="noopener">App369</a>, an app development studio, and has been on the other mic since the very first episode in 2020. More at <a href="https://simondziak.com/" target="_blank" rel="noopener me">simondziak.com</a> and on <a href="https://simondziak.com/podcast" target="_blank" rel="noopener">his Broski Talk page</a>. <a href="/about/simon/">More about Simon →</a></span></div>
+          <div class="tag"><strong>Simon Dziak</strong><span>Host. Runs <a href="https://app369.com" target="_blank" rel="noopener">App369</a>, an app development studio, and has been on the other mic since the very first episode in 2020. More at <a href="https://simondziak.com/" target="_blank" rel="noopener me">simondziak.com</a> and on <a href="https://simondziak.com/podcast" target="_blank" rel="noopener">his Broski Talk page</a>. <a href="/about/simon/">More about Simon →</a></span></div>
         </div>
       </div>
     </div>
