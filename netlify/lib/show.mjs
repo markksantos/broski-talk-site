@@ -77,16 +77,35 @@ export function toEpisode(v) {
   const d = parseDescription(v.description);
   // Only the relaunched show (titles "… | Broski Talk Ep. N", from November 2026) gets episode numbers;
   // the 2020-21 live streams on the channel ("Episode #17") are not episodes of this site.
-  const num = v.published >= SHOW_START ? Number((v.title.match(/Broski Talk Ep\.?\s*(\d+)/i) || v.title.match(/\bEp\.\s*(\d+)\b/) || [])[1]) || null : null;
+  const num = v.published >= SHOW_START ? EPISODE_IDS[v.id] || Number((v.title.match(/Broski Talk Ep\.?\s*(\d+)/i) || v.title.match(/\bEp\.\s*(\d+)\b/) || [])[1]) || null : null;
   const title = v.title.replace(/\s*\|\s*Broski Talk.*$/i, "").trim();
   return { ...v, ...d, num, cleanTitle: title, slug: num ? String(num) : v.id, path: num ? `/episodes/${num}/` : `/episodes/${v.id}/` };
 }
 
 export const SHOW_START = "2026-11-01";
 
+// Episode number = the YouTube number (~/Studio/BroskiTalk/EPISODE-NUMBERS.md). Titles under an A/B test often
+// drop the "| Broski Talk Ep. N" suffix (Ep 14-19 on 2026-12-01), so known ids are numbered here first; a new
+// episode whose title carries the suffix still numbers itself from the title.
+export const EPISODE_IDS = {
+  "9jrxLxHoIGg": 1, "123eSh5vNbU": 2, "sOLQ0Vl8A50": 3, "gd1R-aPgmmA": 4, "DrXlNDhhCgc": 5,
+  "Vs_NIDFfUzQ": 6, "5RT23OCltCY": 7, "vWFAsX4Fxrc": 8, "-K1wm7nbHoM": 9, "rww1Pg8g0So": 10,
+  "wIH6eWDTPw8": 11, "PrRPHjLI1gs": 12, "MtmGlUF6L5M": 13, "2SDxIkN5Zvs": 14, "2TFupjgfqJc": 15,
+  "vzwcMJY-CmM": 16, "VZ4d0OWuegY": 17, "UIf1NhCvjxU": 18, "-Nq8c7elfc8": 19, "E3Xi7trdH1g": 20,
+};
+
 export async function loadShow() {
   const vids = (await loadVideos()).filter((v) => (v.published || "") >= SHOW_START);
-  const episodes = vids.filter((v) => !v.short).map(toEpisode).filter((e) => e.num);
+  const long = vids.filter((v) => !v.short).map(toEpisode);
+  // A new episode whose title has no "Ep. N" (an A/B title) takes the next number after the newest numbered one,
+  // in publish order, so it is never dropped from the site. Its YouTube number should match; check EPISODE-NUMBERS.md.
+  let next = Math.max(0, ...long.map((e) => e.num || 0));
+  const newest = long.filter((e) => e.num).map((e) => e.published).sort().pop() || SHOW_START;
+  for (const e of long.filter((x) => !x.num && x.published >= newest && (x.seconds == null || x.seconds > 600)).sort((a, b) => (a.published + a.id).localeCompare(b.published + b.id))) {
+    Object.assign(e, { num: ++next, slug: String(next), path: `/episodes/${next}/` });
+  }
+  // Newest episode first by number: two episodes can share a publish date (Ep 19 and Ep 20, 2026-12-01).
+  const episodes = long.filter((e) => e.num).sort((a, b) => b.num - a.num);
   const shorts = vids.filter((v) => v.short).map((v) => ({ ...v, ...parseDescription(v.description) }));
   return { episodes, shorts };
 }

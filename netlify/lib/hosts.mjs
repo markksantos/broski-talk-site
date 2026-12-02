@@ -33,7 +33,7 @@ export const HOSTS = {
     lede: "Simon (Szymon) Dziak is a software developer in Miami and the founder of App369 and Workspace369.",
     bio: [
       "App369 is his app studio: custom mobile apps, web apps and AI features, built and fixed for clients. He has shipped 21 projects since 2020 across iOS, Android, macOS and the web.",
-      "Workspace369 is the software he built to run client work: branded proposals clients sign and pay online, then the CRM, projects, invoices, payments, booking and automations behind them.",
+      "Workspace369 is the software he built to run client work: branded proposals clients sign and pay online, then the CRM, projects, invoices, payments and booking behind them.",
       "Simon has been on the other Broski Talk mic since the very first episode in 2020. On the show he brings the builder's side: how the new models actually hold up when you ship real products with them.",
     ],
     links: [
