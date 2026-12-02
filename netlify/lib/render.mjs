@@ -287,7 +287,7 @@ export function episodesPage(show) {
   ${shorts.length ? `<section class="block" aria-labelledby="sh-h"><div class="wrap"><div class="block-head"><h2 id="sh-h">Latest shorts</h2><a href="/shorts/">All shorts →</a></div><ul class="reel">${shorts.slice(0, 5).map((s) => shortCard(s, episodes)).join("")}</ul></div></section>` : ""}`;
   const jsonld = { data: { "@context": "https://schema.org", "@type": "ItemList", name: "Broski Talk episodes", numberOfItems: episodes.length,
     itemListElement: episodes.map((e, i) => ({ "@type": "ListItem", position: i + 1, url: SITE + e.path, name: `Ep ${e.num}: ${e.cleanTitle}` })) } };
-  return shell({ title: "All episodes · Broski Talk", description: `All ${episodes.length} episodes of Broski Talk, the AI podcast from Mark Santos and Simon Dziak, with chapters and the links from each show.`, path: "/episodes/", body, jsonld, active: "/episodes/" });
+  return shell({ title: "All episodes · Broski Talk", description: `All ${episodes.length} episodes of Broski Talk, the AI, tech and business podcast from Mark Santos and Simon Dziak, with chapters and the links from each show.`, path: "/episodes/", body, jsonld, active: "/episodes/" });
 }
 
 export function shortsPage(show) {
@@ -346,7 +346,7 @@ export function newsletterPage(show) {
     { "@type": "BreadcrumbList", itemListElement: [
       { "@type": "ListItem", position: 1, name: "Broski Talk", item: `${SITE}/` },
       { "@type": "ListItem", position: 2, name: "Newsletter", item: `${SITE}/newsletter/` } ] } ] } };
-  return shell({ jsonld, title: "Newsletter: get every new episode · Broski Talk", description: "Sign up for the Broski Talk newsletter: one email for each new episode of the AI podcast from Mark Santos and Simon Dziak, with every link and freebie from the show.", path: "/newsletter/", body, active: "/newsletter/", noBand: true });
+  return shell({ jsonld, title: "Newsletter: get every new episode · Broski Talk", description: "Sign up for the Broski Talk newsletter: one email for each new episode of the AI, tech and business podcast from Mark Santos and Simon Dziak, with every link and freebie from the show.", path: "/newsletter/", body, active: "/newsletter/", noBand: true });
 }
 
 /* ---------------- home page sections (filled between <!-- name:start/end --> markers) ---------------- */

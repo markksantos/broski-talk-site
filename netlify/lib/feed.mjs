@@ -6,7 +6,7 @@ import { SITE, CHANNEL, esc, clock, thumb } from "./show.mjs";
 import { HOSTS, SHOW_LINK } from "./hosts.mjs";
 
 const TITLE = "Broski Talk Podcast";
-const DESCRIPTION = "AI · Tech · Business. Mark Santos and Simon Dziak break down the week in AI: new models, tools, launches and what they mean for people who build with them. New episodes on YouTube.";
+const DESCRIPTION = "AI · Tech · Business. Mark Santos and Simon Dziak break down the week in AI, tech and business: new models, tools, launches and what they mean for people who build with them and run businesses. New episodes on YouTube.";
 const rfc822 = (iso) => new Date(`${iso}T12:00:00Z`).toUTCString();
 const cdata = (s) => `<![CDATA[${String(s).replace(/]]>/g, "]]]]><![CDATA[>")}]]>`;
 
