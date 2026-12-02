@@ -244,3 +244,11 @@ input, select, textarea { font-size: max(16px, 1em); }
   .host-head .ph { width: min(78%, 360px); justify-self: center; order: -1; }
   .sites a { grid-template-columns: 1fr; grid-template-areas: "name" "note" "url"; }
 }
+
+/* episode transcript (published captions), collapsed under its chapters */
+.transcript .lede-sm { margin: 8px 0 18px; color: var(--ink-2); font-size: 16px; max-width: 62ch; }
+.transcript details { border-top: 1.5px solid var(--line); padding-top: 18px; }
+.transcript summary { cursor: pointer; font-weight: 800; font-size: 17px; }
+.transcript h3 { margin: 28px 0 10px; font-size: clamp(17px, 1.4vw, 20px); font-weight: 800; letter-spacing: -.01em; }
+.transcript h3 a { color: var(--ink-2); text-decoration: none; font-variant-numeric: tabular-nums; margin-right: .4em; }
+.transcript p { margin: 0 0 14px; color: var(--ink-2); font-size: 16px; line-height: 1.6; max-width: 68ch; }

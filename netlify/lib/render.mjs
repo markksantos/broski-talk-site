@@ -2,6 +2,44 @@
 // Built from live show data (see show.mjs), so a new upload appears with no redeploy.
 
 import { SITE, CHANNEL, esc, clock, niceDate, thumb, thumbShort } from "./show.mjs";
+import transcripts from "../data/transcripts.json" with { type: "json" };
+// Transcripts are published only for episodes whose captions a person has corrected (Google: don't publish raw,
+// uncorrected speech-to-text). On 2026-12-01 the uploaded captions still read "Chachapiti", "Clod Code" and doubled
+// words, so the list is empty; add an episode's video id here once its transcripts.json entry is cleaned.
+const TRANSCRIPT_READY = new Set([]);
+
+const HOST_IDS = [{ "@id": `${SITE}/#mark` }, { "@id": `${SITE}/#simon` }];
+// uploadDate needs a time zone (Google video docs, checked 2026-12-01): the exact YouTube publish time when known.
+const uploadIso = (v) => v.at || `${v.published}T12:00:00Z`;
+
+/** A visible "Questions" block plus matching FAQPage JSON-LD. Only for questions the page really answers. */
+export function faqSection(path, title, items) {
+  const html = `<section class="block about-ep" aria-labelledby="faq-h"><div class="wrap">
+    <h2 id="faq-h">${esc(title)}</h2>
+    <div class="qas">
+      ${items.map(([id, q, a]) => `<div class="qa" id="${id}"><h3><a href="#${id}">${esc(q)}</a></h3><p>${esc(a)}</p></div>`).join("\n      ")}
+    </div>
+  </div></section>`;
+  const ld = { "@type": "FAQPage", "@id": `${SITE}${path}#faq`, mainEntity: items.map(([id, q, a]) => ({ "@type": "Question", name: q, url: `${SITE}${path}#${id}`, acceptedAnswer: { "@type": "Answer", text: a } })) };
+  return { html, ld };
+}
+
+/** The episode's own uploaded captions, grouped under its chapters. Auto captions are never used (they mishear names). */
+function transcriptSection(e) {
+  const paras = TRANSCRIPT_READY.has(e.id) ? transcripts[e.id] : null;
+  if (!paras || !paras.length) return "";
+  const chs = e.chapters.length ? e.chapters : [{ t: 0, title: "" }];
+  const groups = chs.map((c, i) => ({ c, i, ps: paras.filter(([t]) => t >= c.t && (i === chs.length - 1 || t < chs[i + 1].t)) })).filter((g) => g.ps.length);
+  const words = paras.reduce((n, [, x]) => n + x.split(/\s+/).length, 0);
+  return `<section class="block transcript" aria-labelledby="tr-h"><div class="wrap">
+    <h2 id="tr-h">Transcript of episode ${e.num}</h2>
+    <p class="lede-sm">The words from the episode's published captions, about ${(Math.round(words / 100) * 100).toLocaleString("en-US")} words, under its chapters.</p>
+    <details><summary>Read the full transcript</summary>
+    ${groups.map((g) => `${g.c.title ? `<h3 id="t-${g.i + 1}"><a href="https://www.youtube.com/watch?v=${e.id}&amp;t=${g.c.t}s" target="_blank" rel="noopener">${esc(g.c.ts || "0:00")}</a> ${esc(g.c.title)}</h3>` : ""}
+      ${g.ps.map(([, x]) => `<p>${esc(x)}</p>`).join("\n      ")}`).join("\n    ")}
+    </details>
+  </div></section>`;
+}
 
 export const SOCIAL = [
   { name: "YouTube", url: "https://www.youtube.com/@broskitalk", handle: "SUBSCRIBE" },
@@ -189,7 +227,7 @@ function episodeAbout(e) {
   const list = (xs) => xs.join("; ");
   const faq = [];
   faq.push(["about", `What is Broski Talk episode ${e.num} about?`,
-    `Episode ${e.num} of Broski Talk, "${e.cleanTitle}", is hosted by Mark Santos and Simon Dziak.${first ? ` ${first}` : ""}${e.chapters.length ? ` Its ${e.chapters.length} chapters: ${list(e.chapters.map((c) => c.title))}.` : ""}`]);
+    `Episode ${e.num} of Broski Talk, "${e.cleanTitle}", is hosted by Mark Santos and Simon Dziak.${first ? ` ${first}` : ""}${e.chapters.length ? ` Its ${e.chapters.length} chapters: ${list(e.chapters.map((c) => c.title))}${/[.!?]$/.test(e.chapters.at(-1).title) ? "" : "."}` : ""}`]);
   if (mins) faq.push(["length", `How long is episode ${e.num}, and when did it come out?`,
     `Episode ${e.num} is ${mins} minutes long (${clock(e.seconds)}). It came out on YouTube on ${niceDate(e.published)}.`]);
   if (links.length) faq.push(["links", `What links are mentioned in episode ${e.num}?`,
@@ -239,6 +277,7 @@ export function episodePage(e, show) {
   </div>
 </section>
 ${gate(e)}
+${transcriptSection(e)}
 ${epShorts.length ? `<section class="block" aria-labelledby="sh-h"><div class="wrap"><div class="block-head"><h2 id="sh-h">Shorts from this episode</h2><a href="/shorts/">All shorts →</a></div><ul class="reel">${epShorts.map((s) => shortCard(s, episodes)).join("")}</ul></div></section>` : ""}
 ${about.html}
 <section class="block" aria-label="More episodes"><div class="wrap pager">
@@ -252,9 +291,11 @@ ${about.html}
       "@graph": [
         {
           "@type": "PodcastEpisode", "@id": `${SITE}${e.path}#episode`, url: SITE + e.path, name: e.cleanTitle, episodeNumber: e.num,
-          datePublished: e.published, description: e.summary || e.cleanTitle, ...(e.seconds ? { timeRequired: `PT${Math.floor(e.seconds / 60)}M${e.seconds % 60}S` } : {}),
+          datePublished: uploadIso(e), description: e.summary || e.cleanTitle, creator: HOST_IDS, actor: HOST_IDS, ...(e.seconds ? { timeRequired: `PT${Math.floor(e.seconds / 60)}M${e.seconds % 60}S` } : {}),
           partOfSeries: { "@type": "PodcastSeries", "@id": `${SITE}/#podcast`, name: "Broski Talk", url: SITE + "/" },
-          associatedMedia: { "@type": "VideoObject", name: e.title, description: e.summary, uploadDate: e.published, thumbnailUrl: thumb(e.id), embedUrl: `https://www.youtube.com/embed/${e.id}`, contentUrl: `https://youtu.be/${e.id}`, ...(e.seconds ? { duration: `PT${e.seconds}S` } : {}) },
+          associatedMedia: { "@type": "VideoObject", "@id": `${SITE}${e.path}#video`, name: e.title, description: e.summary || e.cleanTitle, uploadDate: uploadIso(e), thumbnailUrl: thumb(e.id),
+            embedUrl: `https://www.youtube.com/embed/${e.id}`, url: SITE + e.path, ...(e.seconds ? { duration: `PT${e.seconds}S` } : {}), creator: HOST_IDS, inLanguage: "en",
+            ...(e.chapters.length > 1 ? { hasPart: e.chapters.map((c, i) => ({ "@type": "Clip", name: c.title, startOffset: c.t, ...(e.chapters[i + 1] ? { endOffset: e.chapters[i + 1].t } : e.seconds ? { endOffset: e.seconds } : {}), url: `https://www.youtube.com/watch?v=${e.id}&t=${c.t}s` })) } : {}) },
         },
         { "@type": "BreadcrumbList", itemListElement: [
           { "@type": "ListItem", position: 1, name: "Broski Talk", item: SITE + "/" },
@@ -275,7 +316,7 @@ export function episodesPage(show) {
       <div class="txt"><h3>${esc(e.cleanTitle)}</h3><p>${esc(e.summary)}</p></div>
       <span class="meta">${niceDate(e.published).toUpperCase()}${e.seconds ? ` · ${clock(e.seconds)}` : ""}</span>
     </a></li>`).join("\n    ");
-  const body = `<section class="head"><div class="wrap">
+  let body = `<section class="head"><div class="wrap">
     <p class="kicker">AI, tech and business<span>·</span>${episodes.length} episodes</p>
     <h1 class="display">Episodes.</h1>
     <p class="lede">Every episode of Broski Talk, newest first. AI, tech and business: the tools we actually use, what's working, and what's next. Each one has its chapters and a free list of every link we mention.</p>
@@ -285,22 +326,38 @@ export function episodesPage(show) {
   </ul>
   <p class="on-yt" style="margin-top:28px">The first run (2020–21, 19 episodes) is on <a href="${CHANNEL}/streams" target="_blank" rel="noopener">YouTube</a>.</p></div></section>
   ${shorts.length ? `<section class="block" aria-labelledby="sh-h"><div class="wrap"><div class="block-head"><h2 id="sh-h">Latest shorts</h2><a href="/shorts/">All shorts →</a></div><ul class="reel">${shorts.slice(0, 5).map((s) => shortCard(s, episodes)).join("")}</ul></div></section>` : ""}`;
-  const jsonld = { data: { "@context": "https://schema.org", "@type": "ItemList", name: "Broski Talk episodes", numberOfItems: episodes.length,
-    itemListElement: episodes.map((e, i) => ({ "@type": "ListItem", position: i + 1, url: SITE + e.path, name: `Ep ${e.num}: ${e.cleanTitle}` })) } };
+  const total = episodes.reduce((n, e) => n + (e.seconds || 0), 0), timed = episodes.filter((e) => e.seconds).length;
+  const first = episodes[episodes.length - 1], latest = episodes[0];
+  const faq = faqSection("/episodes/", "Questions about the episodes", [
+    ["how-many", "How many episodes of Broski Talk are there?", `${episodes.length} episodes since the show came back on ${niceDate(first.published)}. The latest is episode ${latest.num}, "${latest.cleanTitle}", from ${niceDate(latest.published)}. The first run (2020 to 2021) had 19 live episodes about YouTube, money and mindset.`],
+    ...(timed ? [["how-long", "How long is a Broski Talk episode?", `About ${Math.round(total / timed / 60)} minutes on average across ${timed} episodes, ${Math.round(total / 3600)} hours in all. Each one is split into chapters you can jump to.`]] : []),
+    ["where", "Where can I watch Broski Talk?", "On YouTube at youtube.com/@broskitalk, and on each episode's page here, which has the video, its chapters, the transcript where one is published, and the links from the show."],
+    ["start", "Which episode should I start with?", `Start with the latest, episode ${latest.num}. Every episode covers that week's news in AI, tech and business, so they don't need to be watched in order.`],
+  ]);
+  body += faq.html;
+  const jsonld = { data: { "@context": "https://schema.org", "@graph": [{ "@type": "ItemList", name: "Broski Talk episodes", numberOfItems: episodes.length,
+    itemListElement: episodes.map((e, i) => ({ "@type": "ListItem", position: i + 1, url: SITE + e.path, name: `Ep ${e.num}: ${e.cleanTitle}` })) }, faq.ld] } };
   return shell({ title: "All episodes · Broski Talk", description: `All ${episodes.length} episodes of Broski Talk, the AI, tech and business podcast from Mark Santos and Simon Dziak, with chapters and the links from each show.`, path: "/episodes/", body, jsonld, active: "/episodes/" });
 }
 
 export function shortsPage(show) {
   const { episodes, shorts } = show;
+  const linked = shorts.filter((s) => episodes.some((e) => e.id === s.fullEpisodeId)).length;
+  const faq = faqSection("/shorts/", "Questions about the shorts", [
+    ["what", "What are Broski Talk shorts?", `Clips under a minute cut from the full episodes, ${shorts.length} so far. ${linked === shorts.length ? "Each one links" : `${linked} of them link`} to the episode it came from, so you can watch the whole conversation.`],
+    ["where", "Where do the shorts go out?", "On YouTube Shorts (youtube.com/@broskitalk), Instagram (@broskitalk) and TikTok (@broskitalkpod), a few each day."],
+    ["full", "How do I find the full episode for a short?", "Each short on this page has a \"Full episode\" link under it when it's tied to an episode. The episode page has the video, chapters and links."],
+  ]);
   const body = `<section class="head"><div class="wrap">
     <p class="kicker">Under a minute<span>·</span>${shorts.length} shorts</p>
     <h1 class="display">Shorts.</h1>
-    <p class="lede">The best minute of each episode. Tap one to play it here, or jump to the full episode it came from.</p>
+    <p class="lede">The best moments from each episode, under a minute each. Tap one to play it here, or jump to the full episode it came from.</p>
   </div></section>
   <section style="padding-bottom:clamp(56px,7vw,110px)"><div class="wrap"><ul class="reel">${shorts.map((s) => shortCard(s, episodes, "h2")).join("")}</ul>
-  <p class="on-yt" style="margin-top:28px"><a href="${CHANNEL}/shorts" target="_blank" rel="noopener" style="color:inherit">All shorts on YouTube →</a></p></div></section>`;
-  const jsonld = { data: { "@context": "https://schema.org", "@type": "ItemList", name: "Broski Talk shorts",
-    itemListElement: shorts.map((s, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "VideoObject", name: s.title, uploadDate: s.published, thumbnailUrl: thumbShort(s.id), embedUrl: `https://www.youtube.com/embed/${s.id}`, url: `https://youtube.com/shorts/${s.id}` } })) } };
+  <p class="on-yt" style="margin-top:28px"><a href="${CHANNEL}/shorts" target="_blank" rel="noopener" style="color:inherit">All shorts on YouTube →</a></p></div></section>
+  ${faq.html}`;
+  const jsonld = { data: { "@context": "https://schema.org", "@graph": [{ "@type": "ItemList", name: "Broski Talk shorts",
+    itemListElement: shorts.map((s, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "VideoObject", name: s.title, description: s.summary || s.title, uploadDate: uploadIso(s), thumbnailUrl: thumbShort(s.id), embedUrl: `https://www.youtube.com/embed/${s.id}`, url: `https://youtube.com/shorts/${s.id}`, ...(s.seconds ? { duration: `PT${s.seconds}S` } : {}) } })) }, faq.ld] } };
   return shell({ title: "Shorts · Broski Talk", description: "Every Broski Talk short: the best minute of each episode on AI, tech and business, with a link to the full episode.", path: "/shorts/", body, jsonld, active: "/shorts/" });
 }
 
@@ -314,6 +371,11 @@ export function showJson(show) {
 
 export function newsletterPage(show) {
   const latest = show.episodes.slice(0, 3);
+  const faq = faqSection("/newsletter/", "Questions about the newsletter", [
+    ["cost", "Is the Broski Talk newsletter free?", "Yes. It costs nothing, and the link lists and freebies from each episode are free with the same signup."],
+    ["how-often", "How often will I get an email?", `One email when each new episode comes out, plus the occasional freebie. There are ${show.episodes.length} episodes so far.`],
+    ["unsubscribe", "Can I unsubscribe?", "Yes. Every email has an unsubscribe link that takes you off the list in one click."],
+  ]);
   const rows = latest.map((e) => `<li><a href="${e.path}">
       <img src="${img(thumb(e.id), 600)}" srcset="${srcset(thumb(e.id), [300, 600])}" sizes="(max-width: 900px) 120px, 300px" alt="" width="600" height="338" loading="lazy">
       <span class="no">${pad(e.num)}</span>
@@ -340,8 +402,9 @@ export function newsletterPage(show) {
   </div></section>
   <section class="block" aria-labelledby="lt-h"><div class="wrap"><div class="block-head"><h2 id="lt-h">Latest episodes</h2><a href="/episodes/">All episodes →</a></div><ul class="rows">
     ${rows}
-  </ul></div></section>`;
-  const jsonld = { data: { "@context": "https://schema.org", "@graph": [
+  </ul></div></section>
+  ${faq.html}`;
+  const jsonld = { data: { "@context": "https://schema.org", "@graph": [faq.ld,
     { "@type": "WebPage", "@id": `${SITE}/newsletter/`, url: `${SITE}/newsletter/`, name: "The Broski Talk newsletter", description: "One free email for each new episode of Broski Talk, with the chapters and every link from the show.", isPartOf: { "@id": `${SITE}/#website` }, about: { "@id": `${SITE}/#podcast` } },
     { "@type": "BreadcrumbList", itemListElement: [
       { "@type": "ListItem", position: 1, name: "Broski Talk", item: `${SITE}/` },

@@ -16,3 +16,4 @@ Disallow: /_build/
 Disallow: /api/watch-status
 
 Sitemap: https://broskitalk.com/sitemap.xml
+# The sitemap includes video entries for every episode.

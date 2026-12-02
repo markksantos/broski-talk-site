@@ -112,7 +112,11 @@ export default async (req) => {
   if (p === "/sitemap.xml") {
     const urls = ["/", "/episodes/", "/shorts/", "/newsletter/", "/free/12-skills/", "/about/", "/about/mark/", "/about/simon/", ...show.episodes.map((e) => e.path)];
     const last = (path) => (show.episodes.find((e) => e.path === path)?.published) || show.episodes[0]?.published;
-    const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${last(u)}</lastmod></url>`).join("\n")}\n</urlset>\n`;
+    // Episode pages also carry video entries (Google video sitemaps; a YouTube /embed/ URL is a valid player_loc, checked 2026-12-01).
+    const x = (t = "") => String(t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" })[c]);
+    const video = (u) => { const e = show.episodes.find((ep) => ep.path === u); if (!e) return "";
+      return `<video:video><video:thumbnail_loc>https://i.ytimg.com/vi/${e.id}/maxresdefault.jpg</video:thumbnail_loc><video:title>${x(`Ep ${e.num}: ${e.cleanTitle}`)}</video:title><video:description>${x((e.summary || e.cleanTitle).slice(0, 2000))}</video:description><video:player_loc>https://www.youtube.com/embed/${e.id}</video:player_loc>${e.seconds ? `<video:duration>${e.seconds}</video:duration>` : ""}<video:publication_date>${e.at || e.published + "T12:00:00Z"}</video:publication_date></video:video>`; };
+    const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${last(u)}</lastmod>${video(u)}</url>`).join("\n")}\n</urlset>\n`;
     return new Response(xml, { headers: { "Content-Type": "application/xml", "Netlify-CDN-Cache-Control": "public, durable, s-maxage=3600", "Netlify-Cache-Tag": "show" } });
   }
   if (p === "/episodes" || p === "/episodes/") return html(episodesPage(show));

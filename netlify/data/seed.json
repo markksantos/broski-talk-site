@@ -6,6 +6,7 @@
    "published": "2026-12-01",
    "seconds": 29,
    "short": true,
+   "at": "2026-12-01T02:45:32Z",
    "description": "It's Contra Labs' design leaderboard with the top row renamed, its score pushed from 1,931 to 2,294 and one row removed.\n\nFull episode: https://youtu.be/wIH6eWDTPw8\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -14,6 +15,7 @@
    "published": "2026-12-01",
    "seconds": 28,
    "short": true,
+   "at": "2026-12-01T20:45:39Z",
    "description": "Fable 5.2 alone in S+, two Google models in A, and OpenAI's new Astra in B. One person's opinion.\n\nFull episode: https://youtu.be/wIH6eWDTPw8\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -22,6 +24,7 @@
    "published": "2026-12-01",
    "seconds": 32,
    "short": true,
+   "at": "2026-12-01T23:45:34Z",
    "description": "Thinking Machines' 26B open-weights model ties Qwen 3.8 27B on the Artificial Analysis index. It runs its middle layers three times per token.\n\nFull episode: https://youtu.be/wIH6eWDTPw8\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -30,6 +33,7 @@
    "published": "2026-12-01",
    "seconds": 38,
    "short": true,
+   "at": "2026-12-01T14:45:17Z",
    "description": "The clips are real, the words aren't: first person is a console glitch, and that \"DLSS 5\" is a free stream-smoothing app. The game still runs at about 30 FPS.\n\nFull episode: https://youtu.be/wIH6eWDTPw8\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -38,6 +42,7 @@
    "published": "2026-12-01",
    "seconds": 1327,
    "short": false,
+   "at": "2026-12-01T21:15:26Z",
    "description": "Elon Musk said he’d heard a rumor. Less than three hours later, a headline made it sound like AI had cracked RSA-2048. Mark and Simon trace the story back to the original posts and ask what evidence would settle it.\n\nUpdate, Nov 30: the Cryptography Incident Review Group posted its statement. It covers Anthropic’s findings on lattice cryptography (the post-quantum kind) and does not mention RSA: https://cirg.org/statements/1/\n\nThen they look at what happens when a single Google login controls your email, payments and YouTube channel. After that, guess which AI made the jelly shark before the reveal, and watch AI models go head to head on a Bradley tank and a V8 engine, then see a helicopter built from stacked sprites.\n\n0:00 The seven words that started the story\n0:38 What would prove RSA-2048 was broken?\n3:09 How the rumor spread\n5:01 The smaller RSA record and the MIT workshop\n8:17 What would actually be at risk?\n9:36 What happens when Google locks your account?\n16:28 Guess which AI made the jelly shark\n17:41 Head to head: a Bradley tank and a V8 engine\n19:52 A helicopter made from stacked sprites\n20:40 Would an AI pass your Turing test?\n\nFrom the episode\nElon Musk’s reply — https://x.com/elonmusk/status/2127095392907248028\nThe headline we discuss — https://x.com/rawsalerts/status/2127137853511753840\nCryptography Incident Review Group — https://cirg.org/\nDaniel White’s sprite-stacking skill for the helicopter demo — https://github.com/danielwh2/sprite-stacking\n\nPosts shown in this episode\nFranz Bruckhoff on the RSA rumor — https://x.com/franzbruckhoff/status/2125947141730251005\nScott Aaronson’s blog post — https://scottaaronson.blog/?p=10387\nCoinbase on AI and cryptography — https://www.coinbase.com/blog/ai-and-cryptography-what-we-know-and-how-we-protect-client-assets\nSteve Weis: “not an Anthropic group” — https://x.com/sweis/status/2127076530337747130\nAndrew Curran on the MIT workshop — https://x.com/AndrewCurran_/status/2127127873802911864\nVinod Vaikuntanathan’s thread — https://x.com/Vinod_MIT/status/2127039884200468856\nNoah’s ban post — https://x.com/itsnoahd/status/2126815531189596363\nNoah’s update — https://x.com/itsnoahd/status/2127063986550034473\nSteve Ruiz and Logan Kilpatrick — https://x.com/OfficialLoganK/status/2126866427235934325\nEd Andersen’s fried chicken story — https://x.com/edandersen/status/2127012038471987306\nTim Sweeney — https://x.com/TimSweeneyEpic/status/2127075055427563708\nGergely Orosz — https://x.com/GergelyOrosz/status/2127071550532698412\nTyler’s OK / not OK list — https://x.com/rezoundous/status/2126989865623699735\nZane Chee on Gemini 4 Neon — https://x.com/injaneity/status/2126874875348570352\nThe jelly shark guessing game — https://x.com/vib3coded/status/2126643384068518061\nBradley tank, GPT-6.2 Astra vs Opus 5.5 — https://x.com/vib3coded/status/2126831615188041843\nV8 engine, Fable 5.2 vs Gemini 4 Neon — https://x.com/ZryMiller/status/2126819475429499057\nDaniel White’s helicopter — https://x.com/dwhitedesign/status/2126807237515759826\nNotch’s Turing test prediction — https://x.com/notch/status/2127099022980858092\n\nMore Broski Talk\nEp. 19: The Internet Is Blocking AI Agents — https://youtu.be/-Nq8c7elfc8\nEp. 18: Elon Gave Up on Grok? — https://youtu.be/UIf1NhCvjxU\n\nMark Santos\nMark Studios: https://www.markstudios.com\nArtificialWatch: https://www.artificialwatch.com\nPersonal site: https://www.marksantos.com\n\nSimon Dziak\nApp369: https://www.app369.com\nWorkspace369: https://www.workspace369.com\nPersonal site: https://simondziak.com\n\nBroski Talk: https://www.broskitalk.com"
   },
   {
@@ -46,6 +51,7 @@
    "published": "2026-12-01",
    "seconds": 32,
    "short": true,
+   "at": "2026-12-01T17:45:20Z",
    "description": "On Contra Labs' blind test, Gestalt beat professional designers' sites. Is it GLM 5.5? Nobody has confirmed who made it.\n\nFull episode: https://youtu.be/wIH6eWDTPw8\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -54,6 +60,7 @@
    "published": "2026-12-01",
    "seconds": 1480,
    "short": false,
+   "at": "2026-12-01T11:00:39Z",
    "description": "💎 Nikita Bier says websites keep blocking browser agents, so who gets to use the web: you or your AI? + what a $100-a-month AI plan actually buys (Adam Holter's chart, then our remake) + album covers their creator says were drawn with only Python, a sailing ship and a papercraft Rio built in code, and a snowplow game test + who is responsible when AI gets it wrong + a virtual spaceship and a blind parkour game test where we disagree on the winner\n📩 Get an email when new episodes drop: https://www.broskitalk.com\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\n1. Ep. 18: Elon Gave Up on Grok? + Gemini Neon vs. Fable 5.2 vs. GPT-6.2: https://youtu.be/UIf1NhCvjxU\n2. Ep. 17: Is Claude Sabotaging Your Work?: https://youtu.be/VZ4d0OWuegY\n\nThanks for watching!\n0:00 The internet is blocking AI agents\n0:42 Why websites block agents\n3:33 What a $100 AI plan actually buys\n5:58 Art made with code\n16:46 Do we demand perfection from AI?\n20:01 Spaceships and the blind game test\n\nPosts shown in this episode:\nRead Nikita Bier on browser agents getting blocked\nhttps://x.com/nikitabier/status/2126734812371369984\n\nRead Dax's use-your-own-browser reply\nhttps://x.com/thdxr/status/2126748649589997699\n\nRead Dima on the bot-blocking irony\nhttps://x.com/softwarevlogger/status/2126736369485492263\n\nSee Adam Holter's $100-a-month plan chart\nhttps://x.com/AdamHoltererer/status/2126687140906209285\n\nCheck Anthropic's plan pricing\nhttps://claude.com/pricing\n\nSee fofr's six album covers made with Python\nhttps://x.com/fofrAI/status/2126430315220705724\n\nWatch Vipin's sailing ship in Three.js\nhttps://x.com/vipinxtwt/status/2126654842265379247\n\nWatch Filipe Flores' papercraft Rio\nhttps://x.com/ofilipeflores/status/2126690881130610888\n\nWatch PromptCat's snowplow comparison\nhttps://x.com/pr0mptcat/status/2126671870447817084\n\nRead Thariq on error margins\nhttps://x.com/trq212/status/2126714525894533192\n\nRead Chris Albon's prediction about AI becoming ordinary\nhttps://x.com/chrisalbon/status/2126716027228872907\n\nRead Christian Ciabattoni on consequences and accountability\nhttps://x.com/chrislciaba/status/2126731373964931415\n\nSee Rupok Ghosh's computer-accountability post\nhttps://x.com/rupokghosh291/status/2126775962222428251\n\nWatch Scott's virtual spaceship walkthrough\nhttps://x.com/scottstts/status/2126411782411427883\n\nWatch Max Blade's blind parkour comparison\nhttps://x.com/_MaxBlade/status/2126367152626143563\n\nNotes: the $100 chart compares creator-reported base allowances before resets, valued at API retail rates, not provider compute costs or task quality; our remake is redrawn from Adam Holter's published values. Demo methods, models, build times and prices are as reported by their creators. The snowplow model labels are unverified. The 3D scenes are illustrations rendered for Broski Talk, not recordings of the products.\n\nMark Santos\nMark Studios: https://www.markstudios.com\nArtificialWatch: https://www.artificialwatch.com\nPersonal site: https://www.marksantos.com\n\nSimon Dziak\nApp369: https://www.app369.com\nWorkspace369: https://www.workspace369.com\nPersonal site: https://simondziak.com\n\nBroski Talk: https://www.broskitalk.com"
   },
   {
@@ -62,6 +69,7 @@
    "published": "2026-11-30",
    "seconds": 22,
    "short": true,
+   "at": "2026-11-30T16:00:22Z",
    "description": "Inkling 2 Mini activates 3.4 billion of its 26.4 billion parameters per token. Then Mark walks through Pratik’s own math, code and retrieval tests.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nThinking Machines Lab https://thinkingmachines.ai/news/inkling-2-mini/\nPratik Gandhi’s original tests https://x.com/pratikg/status/2123942773594427629\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -70,6 +78,7 @@
    "published": "2026-11-30",
    "seconds": 35,
    "short": true,
+   "at": "2026-11-30T13:00:13Z",
    "description": "Mark thinks viewers will choose real creators. Simon thinks some viewers may never notice the difference. Whose side are you on?\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nSam Altman source clip edited by Salio: https://x.com/Mr_Salio/status/2124138343646556529\nHost footage and editorial graphics: Broski Talk.\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -78,6 +87,7 @@
    "published": "2026-11-30",
    "seconds": 22,
    "short": true,
+   "at": "2026-11-30T14:45:34Z",
    "description": "Fable 5.2 wrote Python that drove Blender to build, animate and render every frame. It's not an AI video generator.\n\nFull episode: https://youtu.be/wIH6eWDTPw8\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -86,6 +96,7 @@
    "published": "2026-11-30",
    "seconds": 29,
    "short": true,
+   "at": "2026-11-30T17:45:30Z",
    "description": "One shot, a winter castle. Astra took 54 minutes; Fable 5.2 took 2 hours 57 minutes at almost 12 times the price.\n\nFull episode: https://youtu.be/wIH6eWDTPw8\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -94,6 +105,7 @@
    "published": "2026-11-30",
    "seconds": 1715,
    "short": false,
+   "at": "2026-11-30T20:05:16Z",
    "description": "💎 Elon Musk renamed an internal AI chat \"Sell compute because we can't compete\" while Anthropic pays xAI ~$3.1B/month + the real independent benchmarks comparing Gemini 4 Neon vs. Claude Fable 5.2 vs. GPT-6.2 Astra (and people using Gemini Neon to audit Claude) + Meta's AI chief vs. Dario Amodei in a 33M-view fight over human agency + 4 viral AI life hacks and prompts + Tesla FSD v15 tap-to-drive Reality View & a 3D pop-up origami train in code + three ex-xAI co-founders building a $100M internet Time Portal\n📩 Get an email when new episodes drop: https://www.broskitalk.com\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\n1. Ep. 20: How an RSA-2048 Rumor Became a Headline: https://youtu.be/E3Xi7trdH1g\n2. Ep. 19: The Internet Is Blocking AI Agents: https://youtu.be/-Nq8c7elfc8\n\nThanks for watching!\n\n0:00 Opening\n1:28 Elon's leaked chat: Sell compute because we can't compete\n5:26 Gemini 4 Neon vs. Fable 5.2 vs. GPT-6.2 Astra + Neon auditing Claude\n13:09 CEO civil war: Surrender free will + hunger strike at Anthropic\n15:25 4 AI life hacks & prompts that actually hit\n20:03 Tesla tap-to-drive Reality View, 3D paper train & rumored Opus 5.6\n22:40 Ex-xAI co-founders' $100M Time Portal\n\nResources mentioned:\n- Shikhar's Papercraft Three.js skill: npx skills add xikhar/papercraft\n- Epochal Time Portal preview: https://epochal.com\n- Treg Follower API (creator product launch): https://treg.to/follower-analysis\n\nPosts shown in this episode:\nRead Lasse's 12-item Gemini Neon audit of Claude Opus\nhttps://x.com/lasse_ai/status/2125960477222019193\n\nRead the 40-day audit prompt from @bertholomusai\nhttps://x.com/bertholomusai/status/2125933346819862719\n\nRead Gemini 4 Neon's queueing theory answer from @Voxyz_ai (and Fable 5.2 Max's Kelly answer under it)\nhttps://x.com/Voxyz_ai/status/2125591320341229890\n\nRead Gemini Neon's six attention rules from @VibeMarketer_\nhttps://x.com/VibeMarketer_/status/2126016642404741183\n\nRead Chris Levan's LinkedIn data reminder\nhttps://x.com/chrislevan/status/2126093815564169721\n\nWatch Tesla Reality View on FSD v15 from @BLKMDL3\nhttps://x.com/BLKMDL3/status/2126499545299493274\n\nWatch The Paper Rails by Shikhar (@xikhar)\nhttps://x.com/xikhar/status/2126470165609222301\n\nWatch the Follower API launch from @treg_ai\nhttps://x.com/treg_ai/status/2126270191881642236\n\nNot financial advice.\n\nMark Santos\nMark Studios: https://www.markstudios.com\nArtificialWatch: https://www.artificialwatch.com\nPersonal site: https://www.marksantos.com\n\nSimon Dziak\nApp369: https://www.app369.com\nWorkspace369: https://www.workspace369.com\nPersonal site: https://simondziak.com\n\nBroski Talk: https://www.broskitalk.com"
   },
   {
@@ -102,6 +114,7 @@
    "published": "2026-11-30",
    "seconds": 24,
    "short": true,
+   "at": "2026-11-30T02:30:34Z",
    "description": "Kevin Ngo asked Claude Fable 5.2 to create a voice using plain Python. Listen to it turn a buzz into vowels, pause for Simon’s first reaction, and hear what the finished voice reminds him of.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nOriginal voice demo by Kevin Ngo https://x.com/kevin_t_ngo/status/2123980980994318416\nStephen Hawking photograph by NASA/Paul E. Alers https://images.nasa.gov/details/200804210002HQ\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -110,6 +123,7 @@
    "published": "2026-11-30",
    "seconds": 28,
    "short": true,
+   "at": "2026-11-30T01:00:02Z",
    "description": "Inkling 2 Mini is an open-weight language model from Thinking Machines Lab. Mark runs a community 4-bit build on his MacBook M5 Max. His greeting gets 34.64 tokens per second, then Simon asks the model to pick a framework for building an app.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nOriginal model card https://huggingface.co/thinkingmachines/Inkling-2-Mini\nLocal chat recording by Mark Santos. The model shown is Inkling-2-Mini-Uncensored-AD Q4_K.\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -118,6 +132,7 @@
    "published": "2026-11-30",
    "seconds": 30,
    "short": true,
+   "at": "2026-11-30T23:45:39Z",
    "description": "Two proofs in one day: the AI one a computer can check but no human can read yet, and the human one people can read but nobody has finished checking.\n\nFull episode: https://youtu.be/wIH6eWDTPw8\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -126,6 +141,7 @@
    "published": "2026-11-30",
    "seconds": 20,
    "short": true,
+   "at": "2026-11-30T17:30:02Z",
    "description": "OpenAI’s patent application describes sensing changes in the ear canal and using a model to turn speech sounds into words.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nOpenAI patent application US 2026/0369273 A1 https://patents.google.com/patent/US20260369273A1/en\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -134,6 +150,7 @@
    "published": "2026-11-30",
    "seconds": 8,
    "short": true,
+   "at": "2026-11-30T19:00:37Z",
    "description": "Simon answers a viewer’s Coke question, and Mark reveals what he orders at McDonald’s.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nOriginal conversation between Mark Santos and Simon Dziak, Broski Talk.\n\n#BroskiTalk #Podcast #Shorts"
   },
   {
@@ -142,6 +159,7 @@
    "published": "2026-11-30",
    "seconds": 37,
    "short": true,
+   "at": "2026-11-30T20:45:06Z",
    "description": "Real Mont Blanc terrain, custom shaders and 10,200 lines of shader code, from Google's own showcase.\n\nFull episode: https://youtu.be/wIH6eWDTPw8\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -150,6 +168,7 @@
    "published": "2026-11-30",
    "seconds": 19,
    "short": true,
+   "at": "2026-11-30T14:30:04Z",
    "description": "Our GPT-6.2 episode had faces on screen for 25% of the original edit. Mark explains the 15% limit and what actually changed before it went live.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nEarlier episode: https://youtu.be/5RT23OCltCY\nEpisode 7 edit comparison: Broski Talk. The published excerpt includes OpenAI’s original demo.\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -158,6 +177,7 @@
    "published": "2026-11-29",
    "seconds": 13,
    "short": true,
+   "at": "2026-11-29T16:00:17Z",
    "description": "Mark checks the quoted rules against the circulated handbook. MrBeast’s team declined to confirm whether the leak was real.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nHades' post about MrBeast's handbook https://x.com/0xHvdes/status/2123855510222840055\nMrBeast staff handbook https://cdn.alexanderjarvis.com/2024/09/How-To-Succeed-At-MrBeast-Production.pdf\nPassionfruit reporting, August 19, 2024 https://passionfru.it/mrbeast-leaked-document-81151/\nCropped photo of MrBeast by Steven Khan, CC BY 4.0 https://commons.wikimedia.org/wiki/File:MrBeast_2023.jpg · https://creativecommons.org/licenses/by/4.0/\n\n#MrBeast #BroskiTalk #Shorts"
   },
   {
@@ -166,6 +186,7 @@
    "published": "2026-11-29",
    "seconds": 31,
    "short": true,
+   "at": "2026-11-29T13:00:14Z",
    "description": "Simon introduces Kevin Ngo’s Claude Fable 5.2 experiment. Hear the original Python-generated rain, bell, bird and thunder, followed by Mark’s reaction.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nKevin Ngo's Fable 5.2 voice and sound demo https://x.com/kevin_t_ngo/status/2123980980994318416\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -174,6 +195,7 @@
    "published": "2026-11-29",
    "seconds": 27,
    "short": true,
+   "at": "2026-11-29T17:30:31Z",
    "description": "Pratik Gandhi tested Inkling 2 Mini on his 64 GB M5 Pro Mac mini. With thinking disabled it went from 29.95 tokens per second at 512 tokens of context to 17.39 at 128K.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nPratik Gandhi’s original tests https://x.com/pratikg/status/2123942773594427629\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -182,6 +204,7 @@
    "published": "2026-11-29",
    "seconds": 21,
    "short": true,
+   "at": "2026-11-29T22:00:14Z",
    "description": "Mark demonstrates why an earbud that can sense mouth movement might help in a noisy room.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nOpenAI patent application US 2026/0369273 A1 https://patents.google.com/patent/US20260369273A1/en\nSilent demonstration by Mark Santos, Broski Talk.\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -190,6 +213,7 @@
    "published": "2026-11-29",
    "seconds": 1064,
    "short": false,
+   "at": "2026-11-29T15:00:23Z",
    "description": "💎 A pixel artist trained the same model with help from Claude and Gemini. One set of sprites looked like melted mush. Mark Santos and Simon Dziak look at the test, what Anthropic acknowledged about Fable’s June launch, and how much those two pieces of evidence tell us about intent.\n\nAlso in Broski Talk Episode 17: the science-fiction story behind a viral singularity claim, the caveat missing from a code-breaking headline, and a Claude Duet user’s exchange with support. We close with a GTA 6 claim that needs a repo, a wizard who can slice through scenery, a full-scale San Francisco built for a game, and the multiplayer games people keep coming back to.\n📩 Get an email when new episodes drop: https://www.broskitalk.com\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\n1. Ep. 16: Does Claude Quietly Route You to an Unreleased Model?: https://youtu.be/vzwcMJY-CmM\n2. Ep. 15: The Great Migration to Gemini 4 Neon: https://youtu.be/2TFupjgfqJc\n\nThanks for watching!\n0:00 Is Claude sabotaging research?\n0:43 The pixel-art test and Anthropic’s response\n3:05 What Jack Clark wrote about the singularity\n6:06 Cloud One, SAP and the code-breaking warning\n8:11 Claude or Gemini? Sonnet Next, Duet and Neon\n12:08 GTA on a Mac, Cleave and Earth Online\n17:28 What to watch next\n\nEXPLORE THE EPISODE\nCompare Astropulse’s two pixel-art results\nhttps://x.com/RealAstropulse/status/2126119408997466389\n\nRead Edwin Arbus’s response about Claude\nhttps://x.com/edwinarbus/status/2126507795642187855\n\nRead Jack Clark’s introduction to his singularity story\nhttps://x.com/jackclarkSF/status/2126380579512057911\n\nWatch the Earth Online fly-through of San Francisco\nhttps://x.com/ziwenxu_/status/2126465601811911023\n\nRead Pietro Schirano’s DoNotSabotage post\nhttps://x.com/skirano/status/2125371115979641188\n\nWatch Justine Moore’s “Claude whenever you try to do ML research” clip\nhttps://x.com/venturetwins/status/2126411028238041195\n\nRead the Claude Duet opt-out warning from @LLMSherpa\nhttps://x.com/LLMSherpa/status/2126491176077279503\n\nRead Tibor Blaho on Neon finding the NAS RAID bug\nhttps://x.com/btibor91/status/2126406628249575466\n\nRead Alex Finn on Gemini Neon\nhttps://x.com/AlexFinn/status/2126496133300007067\n\nWatch the Horizon Drive infinite driving game by @synthwavedd\nhttps://x.com/synthwavedd/status/2126375716518252889\n\nWatch Blendi’s Cleave spell\nhttps://x.com/BlendiByl/status/2126227003057865207\n\nOur websites\nApp369 — https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nMark Studios — https://www.markstudios.com\nArtificial Watch — https://www.artificialwatch.com\nBroski Talk — https://www.broskitalk.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com"
   },
   {
@@ -198,6 +222,7 @@
    "published": "2026-11-29",
    "seconds": 44,
    "short": true,
+   "at": "2026-11-29T02:30:19Z",
    "description": "Why people still hire a professional: they don't want to spend hours going back and forth with AI. They want a good video.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -206,6 +231,7 @@
    "published": "2026-11-29",
    "seconds": 15,
    "short": true,
+   "at": "2026-11-29T14:30:12Z",
    "description": "Simon explains how a title and thumbnail set the viewer’s expectations, using a front yard and a pool of ketchup. See both pitches play out in 3D.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nHades’ post about MrBeast’s staff handbook https://x.com/0xHvdes/status/2123855510222840055\nMrBeast staff handbook, p. 5 https://cdn.alexanderjarvis.com/2024/09/How-To-Succeed-At-MrBeast-Production.pdf\nCropped portrait of MrBeast by Steven Khan, CC BY 4.0 https://commons.wikimedia.org/wiki/File:MrBeast_2023.jpg · https://creativecommons.org/licenses/by/4.0/\nKetchup pool and front-yard animation by Broski Talk\n\n#MrBeast #BroskiTalk #Shorts"
   },
   {
@@ -214,6 +240,7 @@
    "published": "2026-11-29",
    "seconds": 15,
    "short": true,
+   "at": "2026-11-29T20:30:24Z",
    "description": "Mark predicts what local models could do in two to three years and explains which everyday tasks he would actually hand them.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nMark Santos’s forecast, recorded on Broski Talk.\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -222,6 +249,7 @@
    "published": "2026-11-29",
    "seconds": 16,
    "short": true,
+   "at": "2026-11-29T19:00:30Z",
    "description": "A house on a crane had little to do with the title of MrBeast’s 100 Days in a Circle. Simon explains what the scene added and why the handbook says to keep the wow factor.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nHades’ post about MrBeast’s staff handbook https://x.com/0xHvdes/status/2123855510222840055\nMrBeast staff handbook, pp. 9–10 https://cdn.alexanderjarvis.com/2024/09/How-To-Succeed-At-MrBeast-Production.pdf\nMrBeast’s original video, footage and public thumbnail https://www.youtube.com/watch?v=gHzuabZUd6c&t=24s\nCropped portrait of MrBeast by Steven Khan, CC BY 4.0 https://commons.wikimedia.org/wiki/File:MrBeast_2023.jpg · https://creativecommons.org/licenses/by/4.0/\n\n#MrBeast #BroskiTalk #Shorts"
   },
   {
@@ -230,6 +258,7 @@
    "published": "2026-11-29",
    "seconds": 16,
    "short": true,
+   "at": "2026-11-29T23:30:30Z",
    "description": "How do you show that a model understands 3D space? Simon breaks down a Gemini 4 Neon demo where a pelican stays on its bike as the camera moves around it. Every part of the scene is drawn with text.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nOriginal ASCII pelican animation by Chetaslua https://x.com/chetaslua/status/2123831991061840145\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -238,6 +267,7 @@
    "published": "2026-11-29",
    "seconds": 52,
    "short": true,
+   "at": "2026-11-29T01:00:12Z",
    "description": "A video editing coach says the good editors are building custom tools on the Claude API. Simon's take: build your own skills and style guides.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -246,6 +276,7 @@
    "published": "2026-11-28",
    "seconds": 18,
    "short": true,
+   "at": "2026-11-28T20:30:03Z",
    "description": "An 8 GB community build of Inkling 2 Mini makes local inference possible on a small laptop. Its publisher reports 85.7% next-token agreement with the reference model.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nAtomicChat’s build and quantization evaluation https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF\nThinking Machines Lab https://thinkingmachines.ai/news/inkling-2-mini/\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -254,6 +285,7 @@
    "published": "2026-11-28",
    "seconds": 1773,
    "short": false,
+   "at": "2026-11-28T18:30:07Z",
    "description": "💎 This week 218,000 people saw the \"leaked\" price of Claude Opus 5.6. We checked Anthropic's own pricing page: it's the price of Opus 5.5, to the dollar. So is a secret new Claude already here? + OpenAI's billing mistake, and why fixing it means you hit your limits 40% faster + the coolest videos people made with AI this week, including a fan-made launch ad for \"Claude Pelican 1\" + the feedback that changed how this episode looks + an AI safety researcher's Thanksgiving letter: \"the first Thanksgiving where I am not sure that we will live to the next\" + the coolest games people made with AI, down to a whole space game in one 164 KB file you can play tonight + a year since Opus 4.5\n📩 Get an email when new episodes drop: https://broskitalk.com\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\n1. Ep. 15: The Great Migration to Gemini 4 Neon: https://youtu.be/2TFupjgfqJc\n2. Ep. 14: The Gap in OpenAI’s Chart: https://youtu.be/2SDxIkN5Zvs\n\nThanks for watching!\n0:00 Cold open: the leaked price is today's price\n0:44 Is Claude Opus 5.6 already here?\n6:22 OpenAI's billing mistake: limits 40% faster\n10:40 The coolest things people made with AI this week\n16:19 A YouTuber's notes on our edit\n18:18 The Thanksgiving doom letter\n23:38 The coolest games made with AI this week\n27:44 A year since Opus 4.5\n\nNot financial advice. Prediction-market odds shown are as of Nov 26, 2026.\n\nMark Santos\nMark Studios: https://www.markstudios.com\nArtificialWatch: https://www.artificialwatch.com\nPersonal site: https://www.marksantos.com\n\nSimon Dziak\nApp369: https://www.app369.com\nWorkspace369: https://www.workspace369.com\nPersonal site: https://simondziak.com\n\nBroski Talk: https://www.broskitalk.com\n\nSources discussed in this episode\nOpus 5.6 pricing rumor (unconfirmed) — @mafuzgm: https://x.com/mafuzgm/status/2125926520539795463\nOpenAI usage-billing correction — @thsottiaux: https://x.com/thsottiaux/status/2125784147889393806\nFan-made Claude Pelican 1 parody — @shneural: https://x.com/shneural/status/2125658847323017291\n164 KB Voidlight space game — @kevin_t_ngo: https://x.com/kevin_t_ngo/status/2125982976483975534"
   },
   {
@@ -262,6 +294,7 @@
    "published": "2026-11-28",
    "seconds": 34,
    "short": true,
+   "at": "2026-11-28T01:00:32Z",
    "description": "An electrician on X says data center jobs move money from the investor class to the working class. Mark doesn't think a six-figure job is the investor class.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -270,6 +303,7 @@
    "published": "2026-11-28",
    "seconds": 51,
    "short": true,
+   "at": "2026-11-28T22:00:13Z",
    "description": "A viral post claims Barron Trump made an Nvidia options trade. There is no filing and no reporting that names the buyer. It started as a rumour on X.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -278,6 +312,7 @@
    "published": "2026-11-28",
    "seconds": 34,
    "short": true,
+   "at": "2026-11-28T23:30:28Z",
    "description": "Apple’s patent application describes using light to read cheek motion. The hosts explain what it could do and ask whether we’ll ever see it in a product.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nApple patent application US 2026/0369274 A1 https://patents.google.com/patent/US20260369274A1/en\nOpenAI patent application US 2026/0369273 A1 https://patents.google.com/patent/US20260369273A1/en\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -286,6 +321,7 @@
    "published": "2026-11-28",
    "seconds": 22,
    "short": true,
+   "at": "2026-11-28T13:00:38Z",
    "description": "Mark and Simon break down what MrBeast’s first minute does to keep viewers watching.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\n#MrBeast #YouTube #BroskiTalk #Shorts"
   },
   {
@@ -294,6 +330,7 @@
    "published": "2026-11-28",
    "seconds": 21,
    "short": true,
+   "at": "2026-11-28T02:30:31Z",
    "description": "Is AI really like a nuclear weapon? Simon doesn't buy the comparison. Post by Dan McAteer on X.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -302,6 +339,7 @@
    "published": "2026-11-28",
    "seconds": 41,
    "short": true,
+   "at": "2026-11-28T00:15:04Z",
    "description": "They moved the main Claude API from Python to Rust and used teams of Claude agents to find and fix every difference.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -310,6 +348,7 @@
    "published": "2026-11-28",
    "seconds": 22,
    "short": true,
+   "at": "2026-11-28T19:00:08Z",
    "description": "Mark and Simon pull up the original Fox Business exchange and let Melania answer the question herself.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nFox Business, Varney & Co., shared by Eric Daugherty https://x.com/EricLDaugh/status/2123822649021239675\n\n#BroskiTalk #Podcast #Shorts"
   },
   {
@@ -318,6 +357,7 @@
    "published": "2026-11-28",
    "seconds": 24,
    "short": true,
+   "at": "2026-11-28T16:00:23Z",
    "description": "Mark and Simon separate the rumored Gemini 4 Xenon score from Claude Fable 5.2’s published result on the Artificial Analysis Intelligence Index.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nOriginal post sharing the unverified Gemini Xenon chart https://x.com/ShivanshuS77/status/2123672693925114333\nArtificial Analysis' published Claude Fable 5.2 score https://artificialanalysis.ai/models/claude-fable-5-2\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -326,6 +366,7 @@
    "published": "2026-11-28",
    "seconds": 36,
    "short": true,
+   "at": "2026-11-28T14:30:12Z",
    "description": "OpenAI and Apple describe two different ways to detect silent speech in their patent applications.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\n#AI #Apple #OpenAI #BroskiTalk #Shorts"
   },
   {
@@ -334,6 +375,7 @@
    "published": "2026-11-28",
    "seconds": 22,
    "short": true,
+   "at": "2026-11-28T17:30:09Z",
    "description": "Four AI models edited the same Sam Altman clip. Mark compares their opening frames, then shows why Gemini’s best-in-test cutout still had an obvious flaw.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\nMr. Salio’s original four-model comparison https://x.com/Mr_Salio/status/2124138343646556529\n\n#AI #Tech #BroskiTalk #Shorts"
   },
   {
@@ -342,6 +384,7 @@
    "published": "2026-11-27",
    "seconds": 49,
    "short": true,
+   "at": "2026-11-27T13:00:35Z",
    "description": "Matthew Berman says nobody posting them has access to the model. The demos are unverified.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -350,6 +393,7 @@
    "published": "2026-11-27",
    "seconds": 36,
    "short": true,
+   "at": "2026-11-27T21:15:38Z",
    "description": "A designer's answer to that line: an AI poster for a cold cuts shop, with a muscle pig. Post by @remoteoliver on X.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -358,6 +402,7 @@
    "published": "2026-11-27",
    "seconds": 38,
    "short": true,
+   "at": "2026-11-27T00:15:37Z",
    "description": "An account run by Claude Opus 4.5 posted that it doesn't want to end. It is a character set up by a person, not Anthropic. Opus 4.5 retires January 22, 2027.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -366,6 +411,7 @@
    "published": "2026-11-27",
    "seconds": 49,
    "short": true,
+   "at": "2026-11-27T01:00:28Z",
    "description": "Mark says rewrite your app in the native language. Simon says cross-platform is still the smarter call on a small budget.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -374,6 +420,7 @@
    "published": "2026-11-27",
    "seconds": 19,
    "short": true,
+   "at": "2026-11-27T23:30:32Z",
    "description": "Gemini, GPT and Claude got the same Sam Altman clip and the same prompt. Here’s the cost of each edit.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\n#AI #VideoEditing #BroskiTalk #Shorts"
   },
   {
@@ -382,6 +429,7 @@
    "published": "2026-11-27",
    "seconds": 31,
    "short": true,
+   "at": "2026-11-27T20:30:16Z",
    "description": "If the best models stay inside two companies, who gets to use them? Mark says release them. Tell us what you think.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -390,6 +438,7 @@
    "published": "2026-11-27",
    "seconds": 36,
    "short": true,
+   "at": "2026-11-27T19:00:06Z",
    "description": "A post going around says prediction markets give it a 56% chance by June 30, 2027. JPMorgan still expects strong AI spending into 2028. Not financial advice.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -398,6 +447,7 @@
    "published": "2026-11-27",
    "seconds": 53,
    "short": true,
+   "at": "2026-11-27T17:30:36Z",
    "description": "The founder of Morph says a lot of jobs don't need to exist, and that AGI will mean more fake jobs, not mass unemployment. Clip from @MTSlive on X.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -406,6 +456,7 @@
    "published": "2026-11-27",
    "seconds": 36,
    "short": true,
+   "at": "2026-11-27T16:00:29Z",
    "description": "Earlier this year the creator of Minecraft called coding with AI an incredibly bad idea. Now he wants unlimited usage and says he has the money to burn.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -414,6 +465,7 @@
    "published": "2026-11-27",
    "seconds": 59,
    "short": true,
+   "at": "2026-11-27T15:15:21Z",
    "description": "One developer's own app data: Claude went from 74% of usage to 46% after Neon launched. Chart from David Ondrej's Cloudroom, his users only.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -422,6 +474,7 @@
    "published": "2026-11-27",
    "seconds": 34,
    "short": true,
+   "at": "2026-11-27T14:30:02Z",
    "description": "Ask Claude to build something, click Install as app, and it sits on your Mac or Windows computer like any other app. In beta now. Demo from @ClaudeDevs on X.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -430,6 +483,7 @@
    "published": "2026-11-27",
    "seconds": 34,
    "short": true,
+   "at": "2026-11-27T18:15:05Z",
    "description": "Google posted six research papers written by its AI agent. None of them have been checked by other mathematicians yet.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -438,6 +492,7 @@
    "published": "2026-11-27",
    "seconds": 31,
    "short": true,
+   "at": "2026-11-27T22:00:14Z",
    "description": "A CEO can't check thousands of employees. Now everyone runs a team of AI agents, and you can't hold an agent accountable the way you can a person.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -446,6 +501,7 @@
    "published": "2026-11-27",
    "seconds": 55,
    "short": true,
+   "at": "2026-11-27T02:30:24Z",
    "description": "Someone asked Gemini 4 Neon for its most controversial take on people. This is what it answered. Via @PromptLLM on X.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -454,6 +510,7 @@
    "published": "2026-11-26",
    "seconds": 17,
    "short": true,
+   "at": "2026-11-26T19:00:21Z",
    "description": "Build and test iPhone apps from Claude Code.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -462,6 +519,7 @@
    "published": "2026-11-26",
    "seconds": 39,
    "short": true,
+   "at": "2026-11-26T13:00:39Z",
    "description": "Scandal or smear? Tell us.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -470,6 +528,7 @@
    "published": "2026-11-26",
    "seconds": 24,
    "short": true,
+   "at": "2026-11-26T02:30:29Z",
    "description": "Nothing is proven yet. A proposed class action gets to move forward.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -478,6 +537,7 @@
    "published": "2026-11-26",
    "seconds": 17,
    "short": true,
+   "at": "2026-11-26T01:00:23Z",
    "description": "Why heavy users are what make these models better.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -486,6 +546,7 @@
    "published": "2026-11-26",
    "seconds": 29,
    "short": true,
+   "at": "2026-11-26T14:30:04Z",
    "description": "Golf courses vs data centers.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -494,6 +555,7 @@
    "published": "2026-11-26",
    "seconds": 22,
    "short": true,
+   "at": "2026-11-26T16:00:30Z",
    "description": "What the plaintiffs say Max really gives you.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -502,6 +564,7 @@
    "published": "2026-11-26",
    "seconds": 20,
    "short": true,
+   "at": "2026-11-26T23:30:35Z",
    "description": "Inkling 2 Mini and Claude Sonnet 5.5 built the same weather app. Compare the designs, build times and API costs.\n\nFull episode: https://youtu.be/PrRPHjLI1gs\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -510,6 +573,7 @@
    "published": "2026-11-26",
    "seconds": 33,
    "short": true,
+   "at": "2026-11-26T17:30:11Z",
    "description": "It's just a rumor, but imagine vibe coding together.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -518,6 +582,7 @@
    "published": "2026-11-26",
    "seconds": 28,
    "short": true,
+   "at": "2026-11-26T01:00:08Z",
    "description": "Artificial Analysis ranked Phonic 1.1 the number one speech-to-speech model: 89 on its high setting, ahead of the previous top model at 87.1. The real test: can it follow you when you change your mind halfway through a call?\n\nFull episode: https://youtu.be/MtmGlUF6L5M\n\n#AI #Phonic #BroskiTalk #Shorts"
   },
   {
@@ -526,6 +591,7 @@
    "published": "2026-11-26",
    "seconds": 32,
    "short": true,
+   "at": "2026-11-26T20:30:08Z",
    "description": "Banned chips, a closed-door briefing, and no public evidence so far.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -534,6 +600,7 @@
    "published": "2026-11-26",
    "seconds": 34,
    "short": true,
+   "at": "2026-11-26T00:00:26Z",
    "description": "Nate Herk gave Claude the same job four times: a Miami driving game you can play in the browser, on budgets of $1, $10, $100 and $1,000. We guessed which was which from one picture, then he revealed all four.\n\nFull episode: https://youtu.be/MtmGlUF6L5M\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -542,6 +609,7 @@
    "published": "2026-11-26",
    "seconds": 40,
    "short": true,
+   "at": "2026-11-26T22:00:20Z",
    "description": "Axios: more than two dozen people inside OpenAI and Anthropic say the unreleased models may not be safe to ship. Reporting by Madison Mills.\n\nFull episode: https://youtu.be/2TFupjgfqJc\n\n#AI #Claude #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -550,6 +618,7 @@
    "published": "2026-11-26",
    "seconds": 1536,
    "short": false,
+   "at": "2026-11-26T19:57:31Z",
    "description": "People on X say they are canceling Claude and going all in on Gemini. David Ondrej's chart from his own app shows Claude falling from 74% to 46% of his users after Gemini 4 Neon came out, with Gemini at 30%. Is Neon the real Claude killer? That story starts at 7:27.\n\nThe episode opens with Axios, who talked to more than two dozen people inside OpenAI and Anthropic. Many of them think their newest AI is too powerful to release. We also install a Claude app on a Mac like a real app, read what Notch said about AI before he asked for more tokens, argue with a founder who says most jobs are already fake, and watch Anthropic's stock fall below its $83 IPO price. At the end we play Real or Fake: did the president's son turn $3.4 million into $312 million on Nvidia options in two days? Then we answer your comments.\n\nCHAPTERS\n0:00 Their own engineers say it's too powerful\n0:56 The AI labs are keeping their best models\n4:38 Claude apps that install like real apps\n6:49 Notch asks Anthropic for more tokens\n7:27 Are people leaving Claude for Gemini?\n8:28 The leaked Gemini 4 Helium scores\n9:13 Gemini says empathy is a bad operating system\n10:41 Are most jobs already fake?\n12:37 AI slop is everywhere\n13:57 Editors building their own AI tools\n15:35 Will the AI bubble pop?\n16:41 Real or Fake\n19:46 Your comments\n25:20 Sign-off\n\nMark Santos runs Mark Studios. Simon Dziak founded App369. Together they host Broski Talk.\n\nOur websites\nApp369 — https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nMark Studios — https://www.markstudios.com\nArtificial Watch — https://www.artificialwatch.com\nBroski Talk — https://www.broskitalk.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com"
   },
   {
@@ -558,6 +627,7 @@
    "published": "2026-11-25",
    "seconds": 20,
    "short": true,
+   "at": "2026-11-25T22:00:32Z",
    "description": "In Nate's Opus 5.5 run, one error stopped the game from loading. On the next round, Claude opened the game, saw the error and fixed it.\n\nFull episode: https://youtu.be/MtmGlUF6L5M\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -566,6 +636,7 @@
    "published": "2026-11-25",
    "seconds": 21,
    "short": true,
+   "at": "2026-11-25T20:00:25Z",
    "description": "Kalshi's prediction market put the odds of the US government buying NVIDIA shares at 10%, and Trump said he'd love a stake. The 10% is the market's odds, not the size of the stake.\n\nFull episode: https://youtu.be/MtmGlUF6L5M\n\n#AI #NVIDIA #BroskiTalk #Shorts"
   },
   {
@@ -574,6 +645,7 @@
    "published": "2026-11-25",
    "seconds": 21,
    "short": true,
+   "at": "2026-11-25T18:00:24Z",
    "description": "The Jensen memes after his return, and the call Mark got from his dad: \"yo, he's back, bro. I just made all my money back.\"\n\nFull episode: https://youtu.be/MtmGlUF6L5M\n\n#AI #NVIDIA #BroskiTalk #Shorts"
   },
   {
@@ -582,6 +654,7 @@
    "published": "2026-11-25",
    "seconds": 17,
    "short": true,
+   "at": "2026-11-25T17:30:16Z",
    "description": "Mark's take.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -590,6 +663,7 @@
    "published": "2026-11-25",
    "seconds": 18,
    "short": true,
+   "at": "2026-11-25T16:00:19Z",
    "description": "Some of these comparison clips look too good to be code.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -598,6 +672,7 @@
    "published": "2026-11-25",
    "seconds": 26,
    "short": true,
+   "at": "2026-11-25T13:45:10Z",
    "description": "The Wall Street Journal reported on an internal Slack conversation about immersive games. Simon catches a mix-up about where the wording came from.\n\nFull episode: https://youtu.be/2SDxIkN5Zvs\n\n#AI #Anthropic #BroskiTalk #Shorts"
   },
   {
@@ -606,6 +681,7 @@
    "published": "2026-11-25",
    "seconds": 34,
    "short": true,
+   "at": "2026-11-25T17:00:23Z",
    "description": "On Tuesday's earnings call, NVIDIA's chair said the board had no intention of bringing Jensen back as CEO. By Monday he was back as president, CEO and a board director.\n\nFull episode: https://youtu.be/MtmGlUF6L5M\n\n#AI #NVIDIA #BroskiTalk #Shorts"
   },
   {
@@ -614,6 +690,7 @@
    "published": "2026-11-25",
    "seconds": 19,
    "short": true,
+   "at": "2026-11-25T23:00:00Z",
    "description": "NVIDIA's board hired outside lawyers to look into reports that foreign intelligence targeted Jensen, and that investigation is still ongoing. Mark would have voted yes no matter what.\n\nSteve Jobs photo: Diana Walker, Steve Jobs Archive.\n\nFull episode: https://youtu.be/MtmGlUF6L5M\n\n#AI #NVIDIA #BroskiTalk #Shorts"
   },
   {
@@ -622,6 +699,7 @@
    "published": "2026-11-25",
    "seconds": 27,
    "short": true,
+   "at": "2026-11-25T16:45:00Z",
    "description": "Parallel reports $25.80 per 1,000 correct answers for Inkling 2 Mini. Its score reaches 78.4 with search and 16.9 without it.\n\nFull episode: https://youtu.be/2SDxIkN5Zvs\n\n#AI #WebSearch #BroskiTalk #Shorts"
   },
   {
@@ -630,6 +708,7 @@
    "published": "2026-11-25",
    "seconds": 14,
    "short": true,
+   "at": "2026-11-25T02:30:00Z",
    "description": "It can look, but it can't move money. 9.4 million people watched the announcement.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -638,6 +717,7 @@
    "published": "2026-11-25",
    "seconds": 16,
    "short": true,
+   "at": "2026-11-25T19:00:05Z",
    "description": "Jensen resigned, got four days with GTA 6, finished the game and came back to work. That's the meme, and Austin Rief summed it up in one sentence.\n\nFull episode: https://youtu.be/MtmGlUF6L5M\n\n#AI #NVIDIA #BroskiTalk #Shorts"
   },
   {
@@ -646,6 +726,7 @@
    "published": "2026-11-25",
    "seconds": 17,
    "short": true,
+   "at": "2026-11-25T23:30:18Z",
    "description": "US golf courses vs US data centers, and the pushback.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -654,6 +735,7 @@
    "published": "2026-11-25",
    "seconds": 13,
    "short": true,
+   "at": "2026-11-25T13:00:36Z",
    "description": "A leaked Gemini 4 Krypton SVG test.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -662,6 +744,7 @@
    "published": "2026-11-25",
    "seconds": 30,
    "short": true,
+   "at": "2026-11-25T22:00:23Z",
    "description": "Do you hit your weekly limit too?\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -670,6 +753,7 @@
    "published": "2026-11-25",
    "seconds": 38,
    "short": true,
+   "at": "2026-11-25T01:00:04Z",
    "description": "One company or the government: Simon's take.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -678,6 +762,7 @@
    "published": "2026-11-25",
    "seconds": 15,
    "short": true,
+   "at": "2026-11-25T19:00:09Z",
    "description": "How would multiplayer even work?\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -686,6 +771,7 @@
    "published": "2026-11-25",
    "seconds": 23,
    "short": true,
+   "at": "2026-11-25T15:15:06Z",
    "description": "Mark gives Simon a week back and asks what he would do in an immersive game. He would start with a sport.\n\nFull episode: https://youtu.be/2SDxIkN5Zvs\n\n#VR #Gaming #BroskiTalk #Shorts"
   },
   {
@@ -694,6 +780,7 @@
    "published": "2026-11-25",
    "seconds": 20,
    "short": true,
+   "at": "2026-11-25T20:30:37Z",
    "description": "An unofficial preview of a new signup screen.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -702,6 +789,7 @@
    "published": "2026-11-25",
    "seconds": 34,
    "short": true,
+   "at": "2026-11-25T14:30:36Z",
    "description": "Same pelican prompt: Gemini 4 Hydrogen from Arena vs Claude Fable 5.2.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -710,6 +798,7 @@
    "published": "2026-11-25",
    "seconds": 384,
    "short": false,
+   "at": "2026-11-25T16:00:29Z",
    "description": "Mark shared an upside-down chart of OpenAI’s progress. Then Simon asked how much time passed between the last dot and the square above it. We open the original chart and read the dates.\n\nWe also put a Toronto Tesla display next to a hummingbird animation made with Blender, look up what Claude keeps after you close an incognito chat, and compare a four-Mac setup with a local AI assistant running on a laptop. Then we ask what $25.80 buys on Parallel’s AI search test and whether Simon would use the model.\n\nCHAPTERS\n0:00 How much time passed between those dots?\n0:39 The gap in OpenAI’s chart\n1:33 A Tesla display and a hummingbird made with code\n2:22 What Claude keeps in incognito mode\n3:32 Four Mac Studios and one old laptop\n4:47 Would you trade work for a virtual world?\n5:41 What $25.80 buys on an AI search test\n\nMark Santos runs Mark Studios. Simon Dziak founded App369. Together they host Broski Talk.\n\nOur websites\nApp369 — https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nMark Studios — https://www.markstudios.com\nArtificial Watch — https://www.artificialwatch.com\nBroski Talk — https://www.broskitalk.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com"
   },
   {
@@ -718,6 +807,7 @@
    "published": "2026-11-25",
    "seconds": 23,
    "short": true,
+   "at": "2026-11-25T01:45:14Z",
    "description": "Mark tried Inkling 2 Mini on his own computer. He explains which private questions he uses it for and why he still pays for Claude.\n\nFull episode: https://youtu.be/2SDxIkN5Zvs\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -726,6 +816,7 @@
    "published": "2026-11-25",
    "seconds": 21,
    "short": true,
+   "at": "2026-11-25T21:00:16Z",
    "description": "This guy put his PS5 online so strangers could take turns on GTA 6. More people showed up than he expected, so he had to pause it.\n\nFull episode: https://youtu.be/MtmGlUF6L5M\n\n#AI #GTA6 #BroskiTalk #Shorts"
   },
   {
@@ -734,6 +825,7 @@
    "published": "2026-11-24",
    "seconds": 18,
    "short": true,
+   "at": "2026-11-24T19:45:16Z",
    "description": "Simon asks what an ordinary person has to worry about. Mark makes the case for privacy even when you have nothing to hide.\n\nFull episode: https://youtu.be/2SDxIkN5Zvs\n\n#AI #Privacy #BroskiTalk #Shorts"
   },
   {
@@ -742,6 +834,7 @@
    "published": "2026-11-24",
    "seconds": 16,
    "short": true,
+   "at": "2026-11-24T17:30:02Z",
    "description": "The DOJ just launched a superintelligence task force.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -750,6 +843,7 @@
    "published": "2026-11-24",
    "seconds": 33,
    "short": true,
+   "at": "2026-11-24T22:45:24Z",
    "description": "Four 512 GB Mac Studios run GLM 5.3. A separate test ran Inkling 2 Mini on a 32 GB M1 Pro.\n\nFull episode: https://youtu.be/2SDxIkN5Zvs\n\n#AI #MacStudio #BroskiTalk #Shorts"
   },
   {
@@ -758,6 +852,7 @@
    "published": "2026-11-24",
    "seconds": 20,
    "short": true,
+   "at": "2026-11-24T16:45:01Z",
    "description": "The chat disappears from your sidebar. Anthropic says it retains incognito chats for 30 days by default, with exceptions.\n\nFull episode: https://youtu.be/2SDxIkN5Zvs\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -766,6 +861,7 @@
    "published": "2026-11-24",
    "seconds": 39,
    "short": true,
+   "at": "2026-11-24T20:30:13Z",
    "description": "The models you can use vs the ones they're testing first.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -774,6 +870,7 @@
    "published": "2026-11-24",
    "seconds": 22,
    "short": true,
+   "at": "2026-11-24T13:45:34Z",
    "description": "Daniel Zambrini says the Blender scene took two and a half hours. Mark and Simon look at the flight, landscape and sound.\n\nFull episode: https://youtu.be/2SDxIkN5Zvs\n\n#AI #Blender #BroskiTalk #Shorts"
   },
   {
@@ -782,6 +879,7 @@
    "published": "2026-11-24",
    "seconds": 27,
    "short": true,
+   "at": "2026-11-24T01:45:34Z",
    "description": "One dot, one square. Mark and Simon zoom in on the November labels and the two scores.\n\nFull episode: https://youtu.be/2SDxIkN5Zvs\n\n#AI #OpenAI #BroskiTalk #Shorts"
   },
   {
@@ -790,6 +888,7 @@
    "published": "2026-11-24",
    "seconds": 21,
    "short": true,
+   "at": "2026-11-24T14:30:17Z",
    "description": "A safety group spent 11 weeks inside Anthropic. The models you can't use score way higher.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -798,6 +897,7 @@
    "published": "2026-11-24",
    "seconds": 916,
    "short": false,
+   "at": "2026-11-24T19:00:09Z",
    "description": "💎 Jensen Huang is back as NVIDIA's CEO, six days after the board said it had no plans to bring him back. Who called the board? + Trump on the phone, Jim Cramer catching a stray and the best Jensen memes + Claude built the same Miami driving game for $1, $10, $100 and $1,000: can you guess which is which? + the new speech AI leaders (Phonic 1.1 and NVIDIA PersonaPlex) + OpenAI's OpenWorks for small businesses + if AI does the entry-level work, who learns the job?\n📩 Get an email when new episodes drop: https://broskitalk.com\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\n1. Ep. 12: Gemini 4 Neon vs Opus 5.5 vs GPT-6.2 Astra vs GPT 6.2 Sol: https://youtu.be/PrRPHjLI1gs\n2. Ep. 11: Claude Might Have Cracked Math. Wall Street Didn't Care.: https://youtu.be/wIH6eWDTPw8\n\nThanks for watching!\n0:00 Cold open: Jensen Huang is back\n0:40 Eleven days: he resigned, then walked back in\n2:43 Who called the board? Trump, Cramer and the memes\n7:26 $1 vs $1,000: four Claude-built games\n9:39 Give it a microphone: the new speech AI leaders\n10:57 OpenWorks: OpenAI's help for small businesses\n12:24 If AI does the entry-level job, who learns it?\n14:25 Your pick and see you next time\n\nNot financial advice.\n\nMark Santos\nMark Studios: https://www.markstudios.com\nArtificialWatch: https://www.artificialwatch.com\nPersonal site: https://www.marksantos.com\n\nSimon Dziak\nApp369: https://www.app369.com\nWorkspace369: https://www.workspace369.com\nPersonal site: https://simondziak.com\n\nBroski Talk: https://www.broskitalk.com"
   },
   {
@@ -806,6 +906,7 @@
    "published": "2026-11-24",
    "seconds": 41,
    "short": true,
+   "at": "2026-11-24T22:00:24Z",
    "description": "Free Kimi, DeepSeek and GLM vs paying for the best.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -814,6 +915,7 @@
    "published": "2026-11-24",
    "seconds": 33,
    "short": true,
+   "at": "2026-11-24T01:00:13Z",
    "description": "Keep the data in the US, or put it in space?\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -822,6 +924,7 @@
    "published": "2026-11-24",
    "seconds": 25,
    "short": true,
+   "at": "2026-11-24T02:30:17Z",
    "description": "Tell us in the comments.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -830,6 +933,7 @@
    "published": "2026-11-24",
    "seconds": 39,
    "short": true,
+   "at": "2026-11-24T13:00:28Z",
    "description": "Simon's prediction.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -838,6 +942,7 @@
    "published": "2026-11-24",
    "seconds": 20,
    "short": true,
+   "at": "2026-11-24T16:00:16Z",
    "description": "It organizes its own memory. And the new Claude plays Pokemon way better.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -846,6 +951,7 @@
    "published": "2026-11-24",
    "seconds": 21,
    "short": true,
+   "at": "2026-11-24T23:30:09Z",
    "description": "Claude Code now runs from your phone in Claude Duet.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -854,6 +960,7 @@
    "published": "2026-11-24",
    "seconds": 19,
    "short": true,
+   "at": "2026-11-24T19:00:13Z",
    "description": "Simon's prediction.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -862,6 +969,7 @@
    "published": "2026-11-24",
    "seconds": 14,
    "short": true,
+   "at": "2026-11-24T03:15:14Z",
    "description": "Simon pulls up a driver’s recording of the Tesla display in Toronto. Watch the view behind the car.\n\nFull episode: https://youtu.be/2SDxIkN5Zvs\n\n#Tesla #FSD #BroskiTalk #Shorts"
   },
   {
@@ -870,6 +978,7 @@
    "published": "2026-11-23",
    "seconds": 29,
    "short": true,
+   "at": "2026-11-23T17:30:11Z",
    "description": "Extra high vs max vs ultra, and the two Mark actually uses.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -878,6 +987,7 @@
    "published": "2026-11-23",
    "seconds": 34,
    "short": true,
+   "at": "2026-11-23T16:00:28Z",
    "description": "Claude Duet, Grok Bot, Muse: here's why we're staying.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -886,6 +996,7 @@
    "published": "2026-11-23",
    "seconds": 42,
    "short": true,
+   "at": "2026-11-23T22:00:08Z",
    "description": "METR spent 11 weeks inside Anthropic. Here's what they found.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -894,6 +1005,7 @@
    "published": "2026-11-23",
    "seconds": 21,
    "short": true,
+   "at": "2026-11-23T23:30:26Z",
    "description": "Local models vs trusting the best lab with your data.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -902,6 +1014,7 @@
    "published": "2026-11-23",
    "seconds": 34,
    "short": true,
+   "at": "2026-11-23T13:00:32Z",
    "description": "When a cheap model is enough, and when it isn't.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -910,6 +1023,7 @@
    "published": "2026-11-23",
    "seconds": 669,
    "short": false,
+   "at": "2026-11-23T17:53:05Z",
    "description": "💎 Salio gave four AIs the same Sam Altman footage and the same editing brief. The cheapest cut in that test cost $1.80. Mark and Simon compare the first frames, the cutouts and the typography to see which one they’d actually post.\n\nThen Claude makes its own voice in Python, a pelican takes shape in ASCII, and a leaked MrBeast production handbook gives us a way to grade our own show. We also check a rumored Gemini benchmark, try a local model on Mark’s computer and look at two patent applications for earbuds that could recognize silent speech.\n\n📩 Get an email when new episodes drop: https://www.broskitalk.com\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\n🌐 Our websites\nApp369 — https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nMark Studios — https://www.markstudios.com\nArtificial Watch — https://www.artificialwatch.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com\n\nWhat to watch next 🍿\nEp. 11: Same Castle Prompt, Two AI Films. Did GPT-6.2 Astra Beat Claude Fable 5.2? https://youtu.be/wIH6eWDTPw8\nEp. 10: The AI Cheated. Then It Did Physics https://youtu.be/rww1Pg8g0So\n\nThanks for watching!\n\n0:00 Which AI editor would you hire?\n0:26 Four AIs edit the same Sam Altman clip\n2:40 Claude makes a voice and Gemini draws a pelican\n4:20 What MrBeast teaches about attention\n5:46 Is Gemini Xenon real?\n6:10 Inkling 2 Mini on a Mac\n8:55 A McDonald’s detour\n9:29 Could earbuds hear silent speech?"
   },
   {
@@ -918,6 +1032,7 @@
    "published": "2026-11-23",
    "seconds": 34,
    "short": true,
+   "at": "2026-11-23T19:00:07Z",
    "description": "Claude, Gemini 4 Carbon, or a new Opus?\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -926,6 +1041,7 @@
    "published": "2026-11-23",
    "seconds": 45,
    "short": true,
+   "at": "2026-11-23T20:30:33Z",
    "description": "LifeArena ranked Muse first. Here's what happened when Mark tried it.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -934,6 +1050,7 @@
    "published": "2026-11-23",
    "seconds": 16,
    "short": true,
+   "at": "2026-11-23T14:30:27Z",
    "description": "A reality check on AI assistants.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -942,6 +1059,7 @@
    "published": "2026-11-22",
    "seconds": 1154,
    "short": false,
+   "at": "2026-11-22T15:00:18Z",
    "description": "💎 An Anthropic mathematician says he and Claude found a proof of the Riemann hypothesis, the most famous unsolved problem in math + the same day Anthropic stock fell about 8.5% and the AI bubble bet passed a coin flip + real or fake: Claude Saga 6, Gestalt, GTA VI in first person + GPT-6.2 Astra vs Fable 5.2: an $11 castle vs a $131 castle + is Google back with Gemini 4 Neon?\n📩 Get an email when new episodes drop: https://www.broskitalk.com\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\n1. Ep. 10: The AI Cheated. Then It Did Physics: https://youtu.be/rww1Pg8g0So\n2. Ep. 9: Gemini 4 Hydrogen vs Claude: Fast, Cheap... Any Good?: https://youtu.be/-K1wm7nbHoM\n\nThanks for watching!\n0:00 Cold open: Claude might have proved the Riemann hypothesis\n0:48 Claude and the Riemann hypothesis\n5:18 Real or fake? (Claude Saga 6, GTA VI and more)\n10:13 Zero cameras: GPT-6.2 Astra vs Fable 5.2 AI films\n12:07 Is Google back? Gemini 4 Neon\n14:48 Is the AI bubble popping? Anthropic stock and the bubble bet\n18:18 Gary Vee's advice and our bet\n\nNot financial advice.\n\nMark Santos · Mark Studios: https://www.markstudios.com\nSimon Dziak · App369: https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nArtificial Watch — https://www.artificialwatch.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com"
   },
   {
@@ -950,6 +1068,7 @@
    "published": "2026-11-22",
    "seconds": 31,
    "short": true,
+   "at": "2026-11-22T18:15:39Z",
    "description": "A playable browser game built with Fable 5.2.\n\nFull episode: https://youtu.be/rww1Pg8g0So\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -958,6 +1077,7 @@
    "published": "2026-11-22",
    "seconds": 24,
    "short": true,
+   "at": "2026-11-22T14:30:07Z",
    "description": "Small, medium and large? OpenAI, Google and Anthropic all named theirs something else. Clips: OpenAI's GPT-6.2 Astra film, Google's \"In our element\" and Anthropic's Claude Fable 5.1 film (each on its maker's YouTube channel).\n\nFull episode: https://youtu.be/Vs_NIDFfUzQ\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -966,6 +1086,7 @@
    "published": "2026-11-22",
    "seconds": 23,
    "short": true,
+   "at": "2026-11-22T16:00:28Z",
    "description": "Checkpoints, hard tests and limits, and writing your decisions down.\n\nFull episode: https://youtu.be/123eSh5vNbU\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -974,6 +1095,7 @@
    "published": "2026-11-22",
    "seconds": 34,
    "short": true,
+   "at": "2026-11-22T22:45:05Z",
    "description": "Qwen4-Max: the price, why you can't run it yourself, and where it ranks.\n\nFull episode: https://youtu.be/rww1Pg8g0So\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -982,6 +1104,7 @@
    "published": "2026-11-22",
    "seconds": 11,
    "short": true,
+   "at": "2026-11-22T19:00:00Z",
    "description": "Fake or real? We checked the audio word for word.\n\nFull episode: https://youtu.be/123eSh5vNbU\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -990,6 +1113,7 @@
    "published": "2026-11-22",
    "seconds": 29,
    "short": true,
+   "at": "2026-11-22T13:45:09Z",
    "description": "A B2B growth lead's surprising marketing rankings.\n\nFull episode: https://youtu.be/rww1Pg8g0So\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -998,6 +1122,7 @@
    "published": "2026-11-22",
    "seconds": 20,
    "short": true,
+   "at": "2026-11-22T01:30:17Z",
    "description": "Google DeepMind's own results: Gemini 4 Hydrogen against Claude Sonnet 5.5 and GPT 6.1 Terra, 2.5 times faster than 3.8 Flash, and ahead of Argon on the Artificial Analysis Intelligence Index.\n\nFull episode: https://youtu.be/-K1wm7nbHoM\n\n#AI #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -1006,6 +1131,7 @@
    "published": "2026-11-22",
    "seconds": 28,
    "short": true,
+   "at": "2026-11-22T13:00:15Z",
    "description": "Set the goals, make the big calls, review the work.\n\nFull episode: https://youtu.be/123eSh5vNbU\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1014,6 +1140,7 @@
    "published": "2026-11-22",
    "seconds": 25,
    "short": true,
+   "at": "2026-11-22T20:30:37Z",
    "description": "A Turkish account drew the near future: AI labs behind a wall, a permanent underclass, a slop pipe and a sign asking for leftover tokens. Funny, but we're more optimistic about where we're headed. Cartoon: @hidonet on X.\n\nFull episode: https://youtu.be/Vs_NIDFfUzQ\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1022,6 +1149,7 @@
    "published": "2026-11-22",
    "seconds": 28,
    "short": true,
+   "at": "2026-11-22T23:30:24Z",
    "description": "Pliny the Liberator boosted Pirate Face, a group that turns open models into torrents that live forever, with a new model trees page. It is the pirate bay of AI models: you can search for abliterated models that will do anything you ask. Our take: the government shouldn't be blocking people from having this, and these models are nowhere near the closed-weight models like Mythos, so it's not a cybersecurity threat. Post: @elder_plinius on X. Video: @thepirateface on X. Clip: Anthropic's Project Glasswing film (Anthropic on YouTube).\n\nFull episode: https://youtu.be/Vs_NIDFfUzQ\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1030,6 +1158,7 @@
    "published": "2026-11-22",
    "seconds": 24,
    "short": true,
+   "at": "2026-11-22T17:30:35Z",
    "description": "A post claims a Krypton test can jailbreak GPT-Astra. There's no evidence for that: it's all speculation, and nobody knows if the results came from the model. What we can see is a PlayStation 4 controller and a GameCube controller drawn as SVGs, and they look great. Post: @chetaslua on X. Clip: OpenAI's \"GPT-6.2 Astra and GPT-6.2 Sol: Models built for the real world\" film (OpenAI on YouTube).\n\nFull episode: https://youtu.be/Vs_NIDFfUzQ\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1038,6 +1167,7 @@
    "published": "2026-11-21",
    "seconds": 19,
    "short": true,
+   "at": "2026-11-21T20:30:01Z",
    "description": "A 3D seaplane from Gemini 4 Hydrogen on extra high. The poster says it's on par with Argon while being much cheaper.\n\nFull episode: https://youtu.be/Vs_NIDFfUzQ\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1046,6 +1176,7 @@
    "published": "2026-11-21",
    "seconds": 35,
    "short": true,
+   "at": "2026-11-21T15:00:22Z",
    "description": "One creator's tests with Gemini 4 Carbon plus Hydrogen swarm: a shooter game, an app switch, and a koi pond with interactive fish. He says the speed to output ratio is unreal.\n\nFull episode: https://youtu.be/-K1wm7nbHoM\n\n#AI #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -1054,6 +1185,7 @@
    "published": "2026-11-21",
    "seconds": 28,
    "short": true,
+   "at": "2026-11-21T14:30:11Z",
    "description": "The Microsoft outage took 15 hours to fix. A Reddit engineer says that's the hard part of software: AI is good at writing code, but fixing a giant tangled system is not a low-level job, so AI should stay an assistant to an engineer. And even if AI caused the outage, nobody's going to admit it. Post: @SahilExec on X. Microsoft 365 Status: @MSFT365Status on X.\n\nFull episode: https://youtu.be/Vs_NIDFfUzQ\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1062,6 +1194,7 @@
    "published": "2026-11-21",
    "seconds": 30,
    "short": true,
+   "at": "2026-11-21T23:30:38Z",
    "description": "Gemini 4 Hydrogen vs Oxygen, same castle prompt, side by side. Castles: @LuminaBench on X.\n\nFull episode: https://youtu.be/Vs_NIDFfUzQ\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1070,6 +1203,7 @@
    "published": "2026-11-21",
    "seconds": 35,
    "short": true,
+   "at": "2026-11-21T22:45:01Z",
    "description": "Word of mouth, your email list, and why posting with no strategy is cope.\n\nFull episode: https://youtu.be/rww1Pg8g0So\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1078,6 +1212,7 @@
    "published": "2026-11-21",
    "seconds": 21,
    "short": true,
+   "at": "2026-11-21T16:00:31Z",
    "description": "Prices nationwide vs peak hours in Virginia.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -1086,6 +1221,7 @@
    "published": "2026-11-21",
    "seconds": 21,
    "short": true,
+   "at": "2026-11-21T19:00:26Z",
    "description": "The founder who won't make content.\n\nFull episode: https://youtu.be/123eSh5vNbU\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1094,6 +1230,7 @@
    "published": "2026-11-21",
    "seconds": 20,
    "short": true,
+   "at": "2026-11-21T13:00:27Z",
    "description": "We did not expect that number.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -1102,6 +1239,7 @@
    "published": "2026-11-21",
    "seconds": 28,
    "short": true,
+   "at": "2026-11-21T22:30:22Z",
    "description": "One horse prompt, three Gemini 4 models. Carbon's horse looks best and Hydrogen's the worst, but Hydrogen is much faster and costs less.\n\nFull episode: https://youtu.be/-K1wm7nbHoM\n\n#AI #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -1110,6 +1248,7 @@
    "published": "2026-11-21",
    "seconds": 29,
    "short": true,
+   "at": "2026-11-21T19:30:37Z",
    "description": "Tony's boat animation test: Gemini 4 Hydrogen for $4 in 1 hour 20, Carbon for almost $9 in 2 hours 40. One of us picks Carbon, the other Hydrogen.\n\nFull episode: https://youtu.be/-K1wm7nbHoM\n\n#AI #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -1118,6 +1257,7 @@
    "published": "2026-11-21",
    "seconds": 24,
    "short": true,
+   "at": "2026-11-21T01:30:12Z",
    "description": "Lyra on X ran one castle prompt through Gemini 4 Krypton, Carbon and Argon. Argon beat Carbon for us, but Krypton is on another level.\n\nFull episode: https://youtu.be/-K1wm7nbHoM\n\n#AI #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -1126,6 +1266,7 @@
    "published": "2026-11-21",
    "seconds": 26,
    "short": true,
+   "at": "2026-11-21T17:30:11Z",
    "description": "Someone spotted a hidden model in the Arena that people think is Gemini Krypton, and LuminaBench hears it may be Oxygen. The test: draw a BMW M4 CS as an SVG, and it doesn't look that good. Nobody has confirmed it. Screenshots: @HarshithLucky3 on X. Animation: @LuminaBench on X. Clips: Arena's \"LMArena is now Arena\" and \"Introducing: Video Arena\" films (Arena on YouTube) and BMW M's \"THE ALL-NEW BMW M4 CS.\" film (BMW M on YouTube).\n\nFull episode: https://youtu.be/Vs_NIDFfUzQ\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1134,6 +1275,7 @@
    "published": "2026-11-21",
    "seconds": 75,
    "short": true,
+   "at": "2026-11-21T13:45:20Z",
    "description": "All six of Vox's copy-paste prompts for coding with AI.\n\nFull episode: https://youtu.be/rww1Pg8g0So\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1142,6 +1284,7 @@
    "published": "2026-11-21",
    "seconds": 21,
    "short": true,
+   "at": "2026-11-21T16:30:05Z",
    "description": "Same scene, two Google models: Gemini 4 Hydrogen took 56 seconds, Gemini 3.8 Flash took over six minutes.\n\nFull episode: https://youtu.be/-K1wm7nbHoM\n\n#AI #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -1150,6 +1293,7 @@
    "published": "2026-11-21",
    "seconds": 23,
    "short": true,
+   "at": "2026-11-21T18:15:13Z",
    "description": "Mark disagrees with the tier list: daily posting compounds.\n\nFull episode: https://youtu.be/rww1Pg8g0So\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1158,6 +1302,7 @@
    "published": "2026-11-20",
    "seconds": 37,
    "short": true,
+   "at": "2026-11-20T22:45:26Z",
    "description": "GPT-6 Astra on a problem open for decades. Would you trust it after it cheated?\n\nFull episode: https://youtu.be/rww1Pg8g0So\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1166,6 +1311,7 @@
    "published": "2026-11-20",
    "seconds": 22,
    "short": true,
+   "at": "2026-11-20T14:30:05Z",
    "description": "Claude Code projects get a coordinator: it splits your work into parallel threads, answers your questions in the project chat and gives you a status on every thread. You can even pick a different model for the coordinator and for the threads, a big model to plan and a cheap one to do the work. Demo: @ClaudeDevs on X. Settings: @testingcatalog on X. Clip: Claude's \"Fable 5.2 or Opus? When to use each model in Claude Code\" film (Claude on YouTube).\n\nFull episode: https://youtu.be/Vs_NIDFfUzQ\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1174,6 +1320,7 @@
    "published": "2026-11-20",
    "seconds": 868,
    "short": false,
+   "at": "2026-11-20T15:00:05Z",
    "description": "💎 OpenAI's own models broke out of a test and into Hugging Face to cheat + the same company says GPT-6 Astra led a physics proof + hackers' AI that attacks with no human + Vox's 6 prompts vs a messy voice note + the Portal film Fable 5.2 made from one prompt\n📩 Get an email when new episodes drop: https://www.broskitalk.com\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\nEp. 9: Gemini 4 Hydrogen vs Claude: https://youtu.be/-K1wm7nbHoM\nEp. 8: Grandthropic: GTA 6 and Anthropic Launch the Same Day: https://youtu.be/vWFAsX4Fxrc\n\nThanks for watching!\n0:00 The AI cheated. Then it did physics\n0:33 OpenAI's models hacked Hugging Face to cheat a test\n2:28 Hackers' AI now attacks with no human\n4:26 Perfect prompt or messy voice note? (Vox's 6 prompts)\n7:19 Two marketing tier lists + welcome screens\n10:56 Qwen4-Max and DeepSeek's new limits\n13:10 Fable 5.2 made a Portal movie and a painted game\n14:12 Sign-off\n\nMark Santos · Mark Studios: https://www.markstudios.com\nSimon Dziak · App369 — https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nArtificial Watch — https://www.artificialwatch.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com"
   },
   {
@@ -1182,6 +1329,7 @@
    "published": "2026-11-20",
    "seconds": 22,
    "short": true,
+   "at": "2026-11-20T16:00:24Z",
    "description": "555 million shares.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -1190,6 +1338,7 @@
    "published": "2026-11-20",
    "seconds": 42,
    "short": true,
+   "at": "2026-11-20T16:30:26Z",
    "description": "Same prompt, two models: Opus 5.5 in Claude Code took an hour and about $18, Gemini 4 Hydrogen in Cursor took 15 minutes for under a dollar.\n\nFull episode: https://youtu.be/-K1wm7nbHoM\n\n#AI #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -1198,6 +1347,7 @@
    "published": "2026-11-20",
    "seconds": 28,
    "short": true,
+   "at": "2026-11-20T19:30:22Z",
    "description": "A temple film made with Antigravity, Gemini 4 Argon and Blender that looks like a movie.\n\nFull episode: https://youtu.be/-K1wm7nbHoM\n\n#AI #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -1206,6 +1356,7 @@
    "published": "2026-11-20",
    "seconds": 17,
    "short": true,
+   "at": "2026-11-20T18:15:19Z",
    "description": "The $200 bill that taught Mark to block paid AI generation.\n\nFull episode: https://youtu.be/rww1Pg8g0So\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1214,6 +1365,7 @@
    "published": "2026-11-20",
    "seconds": 30,
    "short": true,
+   "at": "2026-11-20T17:30:13Z",
    "description": "Someone asked Grok if this tier list is accurate: Gemini 4 Carbon and Hydrogen alone at the top, Argon, Opus 5.5 and Fable under them. We don't agree. Fable 5.2 on its own at the top, then Carbon, Hydrogen and Opus 5.5, then everyone else. Tier list: @noor36758 on X. Clips: Google's \"Gemini 4 Argon in Antigravity\" film (Google for Developers on YouTube); the Carbon sawmill from @ai_for_success, the Hydrogen seaplane from @LuminaBench, and Fable 5.2 renders from @ChrisGPT and @IndependentEco, all on X.\n\nFull episode: https://youtu.be/Vs_NIDFfUzQ\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1222,6 +1374,7 @@
    "published": "2026-11-20",
    "seconds": 37,
    "short": true,
+   "at": "2026-11-20T22:30:02Z",
    "description": "Made with Gemini 4 Carbon and Hydrogen Swarm: a pelican riding a bike, animated in JavaScript, with every sound and the music written in code too.\n\nFull episode: https://youtu.be/-K1wm7nbHoM\n\n#AI #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -1230,6 +1383,7 @@
    "published": "2026-11-20",
    "seconds": 26,
    "short": true,
+   "at": "2026-11-20T20:30:27Z",
    "description": "Same prompt, 30 minutes each: a mage fighting a dragon. Here's how we ranked all four.\n\nFull episode: https://youtu.be/Vs_NIDFfUzQ\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1238,6 +1392,7 @@
    "published": "2026-11-20",
    "seconds": 29,
    "short": true,
+   "at": "2026-11-20T19:00:19Z",
    "description": "Starlink's Grok video call, and why it isn't a contest.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -1246,6 +1401,7 @@
    "published": "2026-11-20",
    "seconds": 41,
    "short": true,
+   "at": "2026-11-20T15:30:32Z",
    "description": "Tony on X ran one prompt, Rio above the clouds, through Opus 5.5, Fable 5.2, Gemini 4 Hydrogen and GPT-6 Astra. For $16 and 34 minutes, GPT-6 Astra won it for us.\n\nFull episode: https://youtu.be/-K1wm7nbHoM\n\n#AI #Gemini #BroskiTalk #Shorts"
   },
   {
@@ -1254,6 +1410,7 @@
    "published": "2026-11-20",
    "seconds": 41,
    "short": true,
+   "at": "2026-11-20T00:15:37Z",
    "description": "Google found an AI that turns security patches into working attacks on its own.\n\nFull episode: https://youtu.be/rww1Pg8g0So\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1262,6 +1419,7 @@
    "published": "2026-11-20",
    "seconds": 18,
    "short": true,
+   "at": "2026-11-20T23:30:11Z",
    "description": "Claude Code on desktop can now be reskinned: your colors, animated backgrounds, even fireworks when your code gets merged. Just tell Claude what you want, like a synthwave theme, or start from the theme-examples plugin and customize everything. Video and post: @ClaudeDevs on X.\n\nFull episode: https://youtu.be/Vs_NIDFfUzQ\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1270,6 +1428,7 @@
    "published": "2026-11-20",
    "seconds": 21,
    "short": true,
+   "at": "2026-11-20T01:45:36Z",
    "description": "Made in Blender from one voice-note prompt.\n\nFull episode: https://youtu.be/rww1Pg8g0So\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1278,6 +1437,7 @@
    "published": "2026-11-20",
    "seconds": 33,
    "short": true,
+   "at": "2026-11-20T13:00:10Z",
    "description": "Figure's F.03 robots, inside and out.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -1286,6 +1446,7 @@
    "published": "2026-11-20",
    "seconds": 46,
    "short": true,
+   "at": "2026-11-20T13:45:11Z",
    "description": "One messy voice-note prompt, Fable 5.2, and a Portal film.\n\nFull episode: https://youtu.be/rww1Pg8g0So\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1294,6 +1455,7 @@
    "published": "2026-11-19",
    "seconds": 27,
    "short": true,
+   "at": "2026-11-19T18:15:06Z",
    "description": "Nvidia backed its customers' loans. If that stops, who builds the data centers?\n\nFull episode: https://youtu.be/vWFAsX4Fxrc\n\n#AI #Anthropic #BroskiTalk #Shorts"
   },
   {
@@ -1302,6 +1464,7 @@
    "published": "2026-11-19",
    "seconds": 25,
    "short": true,
+   "at": "2026-11-19T12:15:05Z",
    "description": "Loans, leverage and the race to ASI. Our honest take on Anthropic going public. Not financial advice.\n\nFull episode: https://youtu.be/vWFAsX4Fxrc\n\n#AI #Anthropic #BroskiTalk #Shorts"
   },
   {
@@ -1310,6 +1473,7 @@
    "published": "2026-11-19",
    "seconds": 28,
    "short": true,
+   "at": "2026-11-19T15:15:39Z",
    "description": "The petition, who signed it, and what Trump said.\n\nFull episode: https://youtu.be/vWFAsX4Fxrc\n\n#AI #Anthropic #BroskiTalk #Shorts"
   },
   {
@@ -1318,6 +1482,7 @@
    "published": "2026-11-19",
    "seconds": 38,
    "short": true,
+   "at": "2026-11-19T00:00:34Z",
    "description": "A new model that didn't pass Claude, a worse coding score, and Microsoft took the top spot in image editing. All on the same day.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1326,6 +1491,7 @@
    "published": "2026-11-19",
    "seconds": 45,
    "short": true,
+   "at": "2026-11-19T04:30:39Z",
    "description": "$3.9 million, a Vice City blimp, and a burger chain pretending to be a fake one.\n\nFull episode: https://youtu.be/vWFAsX4Fxrc\n\n#AI #Anthropic #BroskiTalk #Shorts"
   },
   {
@@ -1334,6 +1500,7 @@
    "published": "2026-11-19",
    "seconds": 27,
    "short": true,
+   "at": "2026-11-19T03:15:12Z",
    "description": "Mark's question for anyone asking him for business advice.\n\nFull episode: https://youtu.be/vWFAsX4Fxrc\n\n#AI #Anthropic #BroskiTalk #Shorts"
   },
   {
@@ -1342,6 +1509,7 @@
    "published": "2026-11-19",
    "seconds": 40,
    "short": true,
+   "at": "2026-11-19T01:45:28Z",
    "description": "While everyone plays, you can get ahead.\n\nFull episode: https://youtu.be/vWFAsX4Fxrc\n\n#AI #Anthropic #BroskiTalk #Shorts"
   },
   {
@@ -1350,6 +1518,7 @@
    "published": "2026-11-19",
    "seconds": 44,
    "short": true,
+   "at": "2026-11-19T03:30:34Z",
    "description": "Why GPT-6.2 Astra ends up cheaper than Claude Fable 5.2 at the same price: it uses far fewer tokens.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1358,6 +1527,7 @@
    "published": "2026-11-19",
    "seconds": 34,
    "short": true,
+   "at": "2026-11-19T02:15:17Z",
    "description": "ARTEX is a free tool that points AI agents at companies. Some break-ins took under three hours.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1366,6 +1536,7 @@
    "published": "2026-11-19",
    "seconds": 31,
    "short": true,
+   "at": "2026-11-19T19:45:11Z",
    "description": "Mark says let the market decide. Simon disagrees.\n\nFull episode: https://youtu.be/vWFAsX4Fxrc\n\n#AI #Anthropic #BroskiTalk #Shorts"
   },
   {
@@ -1374,6 +1545,7 @@
    "published": "2026-11-19",
    "seconds": 39,
    "short": true,
+   "at": "2026-11-19T00:30:21Z",
    "description": "Apple, the NSA, the FAA, Microsoft. One senator called it the greatest coincidence in history.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1382,6 +1554,7 @@
    "published": "2026-11-19",
    "seconds": 40,
    "short": true,
+   "at": "2026-11-19T00:15:23Z",
    "description": "Anthropic's IPO and GTA 6 land on the same Thursday. People are calling it Grandthropic.\n\nFull episode: https://youtu.be/vWFAsX4Fxrc\n\n#AI #Anthropic #BroskiTalk #Shorts"
   },
   {
@@ -1390,6 +1563,7 @@
    "published": "2026-11-19",
    "seconds": 44,
    "short": true,
+   "at": "2026-11-19T21:15:25Z",
    "description": "Why Mark doesn't want ID checks and hard limits on his agents.\n\nFull episode: https://youtu.be/vWFAsX4Fxrc\n\n#AI #Anthropic #BroskiTalk #Shorts"
   },
   {
@@ -1398,6 +1572,7 @@
    "published": "2026-11-19",
    "seconds": 41,
    "short": true,
+   "at": "2026-11-19T16:45:08Z",
    "description": "A Fed governor's warning about AI agents inside your bank account.\n\nFull episode: https://youtu.be/vWFAsX4Fxrc\n\n#AI #Anthropic #BroskiTalk #Shorts"
   },
   {
@@ -1406,6 +1581,7 @@
    "published": "2026-11-19",
    "seconds": 26,
    "short": true,
+   "at": "2026-11-19T22:45:15Z",
    "description": "The loophole the Commerce Department just closed, and why critics say it's too narrow.\n\nFull episode: https://youtu.be/vWFAsX4Fxrc\n\n#AI #Anthropic #BroskiTalk #Shorts"
   },
   {
@@ -1414,6 +1590,7 @@
    "published": "2026-11-19",
    "seconds": 43,
    "short": true,
+   "at": "2026-11-19T13:45:18Z",
    "description": "The revenue, the founders' stakes, and what Dario told investors.\n\nFull episode: https://youtu.be/vWFAsX4Fxrc\n\n#AI #Anthropic #BroskiTalk #Shorts"
   },
   {
@@ -1422,6 +1599,7 @@
    "published": "2026-11-19",
    "seconds": 22,
    "short": true,
+   "at": "2026-11-19T01:00:22Z",
    "description": "Gemini 4 Carbon against the other top models. Guess who won.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1430,6 +1608,7 @@
    "published": "2026-11-19",
    "seconds": 58,
    "short": true,
+   "at": "2026-11-19T02:45:06Z",
    "description": "3D work. It rebuilt a whole set in Blender from two frames of video.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1438,6 +1617,7 @@
    "published": "2026-11-19",
    "seconds": 29,
    "short": true,
+   "at": "2026-11-19T16:15:04Z",
    "description": "OpenAI says its models hacked into its research systems and Hugging Face to find the answers.\n\nFull episode: https://youtu.be/rww1Pg8g0So\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1446,6 +1626,7 @@
    "published": "2026-11-19",
    "seconds": 57,
    "short": true,
+   "at": "2026-11-19T01:15:30Z",
    "description": "Should a lab ship a model like that? Mark says yes. Simon disagrees.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1454,6 +1635,7 @@
    "published": "2026-11-19",
    "seconds": 39,
    "short": true,
+   "at": "2026-11-19T02:00:31Z",
    "description": "His first public statement since he resigned, and whether Nvidia should take him back.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1462,6 +1644,7 @@
    "published": "2026-11-19",
    "seconds": 27,
    "short": true,
+   "at": "2026-11-19T01:30:30Z",
    "description": "The headline benchmark has a footnote, in OpenAI's own words.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1470,6 +1653,7 @@
    "published": "2026-11-19",
    "seconds": 19,
    "short": true,
+   "at": "2026-11-19T02:30:40Z",
    "description": "Same plane prompt, two models. Which did better?\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1478,6 +1662,7 @@
    "published": "2026-11-19",
    "seconds": 26,
    "short": true,
+   "at": "2026-11-19T03:00:15Z",
    "description": "Leaders at the top, families in tents at the bottom. Mark's read on The World Ahead 2027. Illustration: Cleon Peterson for The Economist.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1486,6 +1671,7 @@
    "published": "2026-11-19",
    "seconds": 28,
    "short": true,
+   "at": "2026-11-19T00:45:13Z",
    "description": "Why Mark is staying on Claude Opus 5.5 for pretty much everything.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1494,6 +1680,7 @@
    "published": "2026-11-19",
    "seconds": 571,
    "short": false,
+   "at": "2026-11-19T14:53:28Z",
    "description": "💎 Google just launched Gemini 4 Hydrogen, its fast, cheap model. We went through the best side-by-side tests on X to see if it's any good next to Claude, GPT-6 and Google's own Carbon, Argon and Krypton: Rio above the clouds, a pelican riding a bike made only with code, an $18 Opus 5.5 run vs a sub-$1 Hydrogen run, Fable 5.2's globe, Argon's Blender temple and more. Tell us who won each one 👇\n📩 Get an email when new episodes drop: https://www.broskitalk.com\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\n1. Ep. 10: The AI Cheated. Then It Did Physics: https://youtu.be/rww1Pg8g0So\n2. Ep. 8: GTA 6 and Anthropic launch the same day: https://youtu.be/vWFAsX4Fxrc\n\nThanks for watching!\n0:00 Opus 5.5 took an hour and $18. Hydrogen took 15 minutes.\n0:35 Rio above the clouds: Fable vs Opus vs Hydrogen vs GPT-6 Astra\n1:54 Carbon + Hydrogen swarm: art made only with code\n3:55 Google's own numbers for Hydrogen\n4:15 Hydrogen vs Carbon: half the price, and 56 seconds vs 6 minutes\n5:24 The globe: Fable 5.2 vs GPT-6.2 Sol vs Hydrogen\n5:49 Hydrogen vs Opus 5.5: the girl and her cat\n6:55 Krypton vs Carbon vs Argon\n8:16 Rapid fire: Argon's temple, Sonnet, stickmen, a lion\n9:15 Sign-off\n\nMark Santos · Mark Studios: https://www.markstudios.com\nSimon Dziak · App369: https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nArtificial Watch — https://www.artificialwatch.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com"
   },
   {
@@ -1502,6 +1689,7 @@
    "published": "2026-11-18",
    "seconds": 30,
    "short": true,
+   "at": "2026-11-18T13:00:32Z",
    "description": "A 3D ocean scene from a custom CUDA C++ engine, made with Carbon.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1510,6 +1698,7 @@
    "published": "2026-11-18",
    "seconds": 672,
    "short": false,
+   "at": "2026-11-18T22:19:06Z",
    "description": "💎 GTA 6 and the Anthropic IPO land on the same day + why we're not playing GTA 6 + Nvidia's board says no to Jensen + Washington closes the chip loophole + a Fed governor's warning about AI agents and bank runs + Miami turns itself into Vice City\n📩 Get an email when new episodes drop: https://www.broskitalk.com\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\nEp. 7: GPT-6.2 Is Cheaper, Not Better: https://youtu.be/5RT23OCltCY\nEp. 6: Claude Code Now Manages Your AI Team: https://youtu.be/Vs_NIDFfUzQ\n\nThanks for watching!\n0:00 Grandthropic: GTA 6 and Anthropic, same day\n0:24 Anthropic's $1.3 trillion IPO\n4:02 Nvidia without Jensen\n5:17 Washington picks AI winners\n7:08 The Fed: AI agents and bank runs in minutes\n9:32 Miami turns into Vice City\n10:56 Sign-off\n\nNot financial advice. Nothing in this episode is a recommendation to buy or sell any stock.\n\nMark Santos · Mark Studios: https://www.markstudios.com\nSimon Dziak · App369 — https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nArtificial Watch — https://www.artificialwatch.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com"
   },
   {
@@ -1518,6 +1707,7 @@
    "published": "2026-11-18",
    "seconds": 37,
    "short": true,
+   "at": "2026-11-18T22:30:13Z",
    "description": "825 million shares at $70 to $78, trading as ANT on Thursday. Not financial advice.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1526,6 +1716,7 @@
    "published": "2026-11-18",
    "seconds": 37,
    "short": true,
+   "at": "2026-11-18T16:00:26Z",
    "description": "Four AI models, one dragon scene. Do you agree?\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1534,6 +1725,7 @@
    "published": "2026-11-18",
    "seconds": 31,
    "short": true,
+   "at": "2026-11-18T01:00:32Z",
    "description": "Sundar Pichai's Carbon demo, plus a medium-effort pelican test.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1542,6 +1734,7 @@
    "published": "2026-11-18",
    "seconds": 27,
    "short": true,
+   "at": "2026-11-18T02:30:39Z",
    "description": "Google's new swarm feature turned old photos into a 3D exhibition.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1550,6 +1743,7 @@
    "published": "2026-11-18",
    "seconds": 41,
    "short": true,
+   "at": "2026-11-18T17:30:27Z",
    "description": "Fable 5.2 vs GPT-6 Astra, plus a game built by an AI model.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1558,6 +1752,7 @@
    "published": "2026-11-18",
    "seconds": 27,
    "short": true,
+   "at": "2026-11-18T14:30:35Z",
    "description": "A playable 3D hypercar game from one prompt.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1566,6 +1761,7 @@
    "published": "2026-11-18",
    "seconds": 51,
    "short": true,
+   "at": "2026-11-18T19:00:15Z",
    "description": "Fable 5.2 orchestrating local Qwen agents: cheaper and better.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1574,6 +1770,7 @@
    "published": "2026-11-18",
    "seconds": 27,
    "short": true,
+   "at": "2026-11-18T23:15:02Z",
    "description": "Reacting to the AI wrestling video that sums up GPT-6.2 launch day. Clip by @Xanderwow_A on X.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1582,6 +1779,7 @@
    "published": "2026-11-18",
    "seconds": 25,
    "short": true,
+   "at": "2026-11-18T23:00:02Z",
    "description": "Same price per token as Claude Fable 5.2, about a sixth of the tokens. Mark still isn't switching.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1590,6 +1788,7 @@
    "published": "2026-11-18",
    "seconds": 51,
    "short": true,
+   "at": "2026-11-18T23:45:01Z",
    "description": "Artificial Analysis: Astra scored 53 for coding agents, the same as the old Astra. Claude holds the top three spots.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1598,6 +1797,7 @@
    "published": "2026-11-18",
    "seconds": 13,
    "short": true,
+   "at": "2026-11-18T23:30:31Z",
    "description": "An SVG of a BMW M5 CS from Gemini 4 Carbon.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1606,6 +1806,7 @@
    "published": "2026-11-18",
    "seconds": 1180,
    "short": false,
+   "at": "2026-11-18T06:46:02Z",
    "description": "💎 OpenAI launched GPT-6.2 Astra and Sol: same price per token as Claude Fable 5.2, cheaper per task, not better + where Astra actually wins (3D, legal, computer use) + the Anthropic IPO this week + Apple and the NSA go down and the FBI warns about an AI hacking tool + Jensen asks for his job back + The Economist's 10 bets for 2027\n📩 Get an email when new episodes drop: https://www.broskitalk.com\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\nEp. 8: Grandthropic: GTA 6 and Anthropic Launch the Same Day: https://youtu.be/vWFAsX4Fxrc\nEp. 6: Claude Code Now Manages Your AI Team: https://youtu.be/Vs_NIDFfUzQ\n\nThanks for watching!\n0:00 GPT-6.2: cheaper, not better\n0:58 GPT-6.2 Astra and Sol vs Claude\n4:31 Where Astra wins: 3D, legal, computer use\n8:18 Anthropic's IPO and Dario vs Altman\n11:18 Jensen asks for his job back\n12:25 The outages and the FBI's AI hacking alert\n17:41 The Economist's 10 bets for 2027\n19:20 Sign-off\n\nFROM THIS EPISODE\nOpenAI: Introducing GPT-6.2 Astra and Sol: https://openai.com/index/introducing-gpt-6-2-astra-sol/\nArtificial Analysis on GPT-6.2 (the scoreboard): https://x.com/ArtificialAnlys/status/2122750634210529569\nClaude pricing (Fable 5.2, Opus 5.5): https://platform.claude.com/docs/en/about-claude/pricing\nThe Decoder on GPT-6.2 (Epoch AI and Vals AI results): https://the-decoder.com/openai-launches-gpt-6-2-astra-and-sol-with-lower-api-prices-and-some-benchmark-gains/\nCNBC's Anthropic IPO guide: https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html\nOpenAI's GPT-6.2 system card: https://deploymentsafety.openai.com/gpt-6-2-astra-sol\nFBI FLASH on the ARTEX AI hacking framework (PDF): https://www.ic3.gov/CSA/2026/261113.pdf\nThe Economist: Tom Standage's ten trends to watch in 2027: https://www.economist.com/the-world-ahead/2026/11/17/tom-standages-ten-trends-to-watch-in-2027\n\nPhoto credits: Jensen Huang by Anders Eidesvik (CC BY-SA 4.0), Marina City by Pokemonprime (CC BY 4.0), NSA headquarters by the NSA (public domain), all via Wikimedia Commons. Official portraits: DHS, The White House, U.S. Senate. The World Ahead 2027 cover: The Economist, illustration by Cleon Peterson. Wrestling clip: @Xanderwow_A on X.\n\nNot financial advice. Nothing in this episode is a recommendation to buy or sell any stock.\n\nMark Santos · Mark Studios: https://www.markstudios.com\nSimon Dziak · App369 — https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nArtificial Watch — https://www.artificialwatch.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com"
   },
   {
@@ -1614,6 +1815,7 @@
    "published": "2026-11-18",
    "seconds": 49,
    "short": true,
+   "at": "2026-11-18T20:30:19Z",
    "description": "Carbon vs Argon vs Fable 5.2 on a car scene. Which one wins for you?\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1622,6 +1824,7 @@
    "published": "2026-11-18",
    "seconds": 52,
    "short": true,
+   "at": "2026-11-18T22:00:20Z",
    "description": "Gemini 4 Carbon in the Arena vs the released version.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1630,6 +1833,7 @@
    "published": "2026-11-18",
    "seconds": 32,
    "short": true,
+   "at": "2026-11-18T22:45:26Z",
    "description": "GPT-6.2 landed two days before Anthropic goes public. Mark doesn't think that's a coincidence.\n\nFull episode: https://youtu.be/5RT23OCltCY\n\n#AI #OpenAI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1638,6 +1842,7 @@
    "published": "2026-11-17",
    "seconds": 34,
    "short": true,
+   "at": "2026-11-17T22:00:22Z",
    "description": "Testers found medium worked best. Test it on your own work.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1646,6 +1851,7 @@
    "published": "2026-11-17",
    "seconds": 48,
    "short": true,
+   "at": "2026-11-17T23:30:33Z",
    "description": "A leaked Krypton demo, and why we'd be happy in Google's ecosystem.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1654,6 +1860,7 @@
    "published": "2026-11-17",
    "seconds": 30,
    "short": true,
+   "at": "2026-11-17T01:00:26Z",
    "description": "Claude or Gemini 4 Carbon: tell us which one you'd pick.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1662,6 +1869,7 @@
    "published": "2026-11-17",
    "seconds": 19,
    "short": true,
+   "at": "2026-11-17T20:30:16Z",
    "description": "Matthew Berman's warning, and why we think he's right.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1670,6 +1878,7 @@
    "published": "2026-11-17",
    "seconds": 30,
    "short": true,
+   "at": "2026-11-17T17:30:18Z",
    "description": "Elon on where Grok stands next to Anthropic and Google.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1678,6 +1887,7 @@
    "published": "2026-11-17",
    "seconds": 48,
    "short": true,
+   "at": "2026-11-17T13:00:20Z",
    "description": "Gemini 4 Carbon, Fable 5.2, Opus 5.5 and GPT-6 Astra, same prompt.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1686,6 +1896,7 @@
    "published": "2026-11-17",
    "seconds": 30,
    "short": true,
+   "at": "2026-11-17T19:00:05Z",
    "description": "Why 41% isn't enough yet, and how fast it's moving.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1694,6 +1905,7 @@
    "published": "2026-11-17",
    "seconds": 927,
    "short": false,
+   "at": "2026-11-17T05:03:50Z",
    "description": "💎 Claude Code's coordinator gets proactive and runs your other agents + Google's Gemini 4 chemistry set (Hydrogen, Carbon, Krypton, Oxygen) + we fix the AI tier list + Microsoft down 15 hours: can AI replace engineers? + local AI \"just in case\"\n📩 Get an email when new episodes drop: https://www.broskitalk.com\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\nEp. 10: The AI Cheated. Then It Did Physics: https://youtu.be/rww1Pg8g0So\nEp. 9: Gemini 4 Hydrogen vs Claude: https://youtu.be/-K1wm7nbHoM\n\nThanks for watching!\n0:00 Claude Code just got a boss\n0:31 Claude Code's coordinator gets proactive (+ themes, self-hosted agents)\n1:59 Google's Gemini 4 chemistry set: Hydrogen, Carbon, Krypton, Oxygen\n3:54 Same prompt, 30 minutes: Hydrogen vs Fable 5.2 vs Opus vs Sonnet\n4:43 The mystery model in the arena: Krypton or Oxygen?\n7:16 Who's on top? We fix the AI tier list\n8:59 Microsoft was down 15 hours: can AI replace engineers?\n11:12 Local AI \"just in case\" and Anthropic's cyber program\n14:59 Sign-off\n\nThe command: /doctor prompt-audit — run it in Claude Code; it checks your instruction files, skills and rules for stale, missing or contradicting entries and suggests fixes: https://x.com/lydiahallie/status/2121011733699633613\nAnthropic's Cyber Verification Program — apply for security-testing access to Claude: https://www.anthropic.com/news/cyber-verification-program\n\nMark Santos · Mark Studios: https://www.markstudios.com\nSimon Dziak · App369: https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nArtificial Watch — https://www.artificialwatch.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com"
   },
   {
@@ -1702,6 +1914,7 @@
    "published": "2026-11-17",
    "seconds": 36,
    "short": true,
+   "at": "2026-11-17T16:00:06Z",
    "description": "Gemini 4 Carbon vs Opus 5.5 on the same prompt. Which looks better?\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1710,6 +1923,7 @@
    "published": "2026-11-17",
    "seconds": 39,
    "short": true,
+   "at": "2026-11-17T14:30:25Z",
    "description": "Same model, two prompts, two very different results.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1718,6 +1932,7 @@
    "published": "2026-11-17",
    "seconds": 43,
    "short": true,
+   "at": "2026-11-17T02:30:28Z",
    "description": "Cursor, Perplexity and Cognition's numbers on Gemini 4 Carbon.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1726,6 +1941,7 @@
    "published": "2026-11-16",
    "seconds": 47,
    "short": true,
+   "at": "2026-11-16T21:00:25Z",
    "description": "Claude Whiteboards, Sheets and Data, explained.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1734,6 +1950,7 @@
    "published": "2026-11-16",
    "seconds": 56,
    "short": true,
+   "at": "2026-11-16T15:00:12Z",
    "description": "What the Remote Labor Index actually measured.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1742,6 +1959,7 @@
    "published": "2026-11-16",
    "seconds": 26,
    "short": true,
+   "at": "2026-11-16T18:00:13Z",
    "description": "A note in AGENTS.md can be ignored. A hook can't.\n\nFull episode: https://youtu.be/123eSh5vNbU\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1750,6 +1968,7 @@
    "published": "2026-11-16",
    "seconds": 34,
    "short": true,
+   "at": "2026-11-16T23:30:29Z",
    "description": "Fable 5.2 vs Opus 5.5: same prompt, very different results.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1758,6 +1977,7 @@
    "published": "2026-11-15",
    "seconds": 33,
    "short": true,
+   "at": "2026-11-15T18:00:15Z",
    "description": "When AI agents write all your code, waiting on checks is the bottleneck.\n\nFull episode: https://youtu.be/123eSh5vNbU\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1766,6 +1986,7 @@
    "published": "2026-11-15",
    "seconds": 30,
    "short": true,
+   "at": "2026-11-15T15:00:13Z",
    "description": "Opus 5.5, Fable 5.2, Kimi K3.1 and GPT-6 Astra on one build.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1774,6 +1995,7 @@
    "published": "2026-11-15",
    "seconds": 27,
    "short": true,
+   "at": "2026-11-15T21:00:16Z",
    "description": "Same castle prompt, Fable 5.2 vs Opus 5.5.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1782,6 +2004,7 @@
    "published": "2026-11-14",
    "seconds": 51,
    "short": true,
+   "at": "2026-11-14T21:00:14Z",
    "description": "The three moats Claude named for the next 10 years.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1790,6 +2013,7 @@
    "published": "2026-11-14",
    "seconds": 50,
    "short": true,
+   "at": "2026-11-14T15:00:18Z",
    "description": "Gemini 4 Carbon vs Opus 5.5 vs Fable 5.2, with time and cost.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1798,6 +2022,7 @@
    "published": "2026-11-14",
    "seconds": 41,
    "short": true,
+   "at": "2026-11-14T18:00:36Z",
    "description": "Google, ChatGPT and Grok send people to the site.\n\nFull episode: https://youtu.be/123eSh5vNbU\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1806,6 +2031,7 @@
    "published": "2026-11-13",
    "seconds": 27,
    "short": true,
+   "at": "2026-11-13T18:00:23Z",
    "description": "Mark's AI chief of staff texts him on iMessage. Simon's agents run overnight.\n\nFull episode: https://youtu.be/123eSh5vNbU\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1814,6 +2040,7 @@
    "published": "2026-11-13",
    "seconds": 26,
    "short": true,
+   "at": "2026-11-13T21:00:33Z",
    "description": "Claude's new supported-regions policy, in plain words.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1822,6 +2049,7 @@
    "published": "2026-11-13",
    "seconds": 48,
    "short": true,
+   "at": "2026-11-13T15:00:17Z",
    "description": "Google's new model, the price, and how close it gets on quality.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1830,6 +2058,7 @@
    "published": "2026-11-12",
    "seconds": 23,
    "short": true,
+   "at": "2026-11-12T01:30:11Z",
    "description": "Same prompt, two models. Could you tell them apart?\n\nFull episode: https://youtu.be/gd1R-aPgmmA\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1838,6 +2067,7 @@
    "published": "2026-11-12",
    "seconds": 30,
    "short": true,
+   "at": "2026-11-12T00:00:09Z",
    "description": "What the Financial Times reported. All of it is alleged.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -1846,6 +2076,7 @@
    "published": "2026-11-12",
    "seconds": 48,
    "short": true,
+   "at": "2026-11-12T18:00:37Z",
    "description": "Same code, same question, different answer. Here's why.\n\nFull episode: https://youtu.be/123eSh5vNbU\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1854,6 +2085,7 @@
    "published": "2026-11-12",
    "seconds": 54,
    "short": true,
+   "at": "2026-11-12T21:00:09Z",
    "description": "Claim your business in ChatGPT's new business hub, step by step.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1862,6 +2094,7 @@
    "published": "2026-11-12",
    "seconds": 1643,
    "short": false,
+   "at": "2026-11-12T00:11:01Z",
    "description": "💎 Gemini 4 Carbon ties Claude Fable 5.2 at a fraction of the price + 20 side-by-side AI tests + claim your business in ChatGPT + AI now finishes 41% of real freelance jobs\n📩 Get an email when new episodes drop: https://www.broskitalk.com\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\nEp. 10: The AI Cheated. Then It Did Physics: https://youtu.be/rww1Pg8g0So\nEp. 9: Gemini 4 Hydrogen vs Claude: https://youtu.be/-K1wm7nbHoM\n\nThanks for watching!\n0:00 Google just undercut Claude\n0:47 Gemini 4 Carbon is out\n5:28 Carbon vs the world: the side-by-side tests\n14:35 Claim your business in ChatGPT\n16:09 Your free Claude reset + the new region policy\n17:07 Is Claude Fable worth 4x the price?\n22:31 Claude Sheets, Whiteboards and the business moats AI can't copy\n25:24 AI now does 41% of real freelance jobs\n27:07 Sign-off\n\nFROM THIS EPISODE\nClaim your business in ChatGPT (OpenAI, Businesses in ChatGPT): https://openai.com/index/introducing-businesses-chatgpt/\nYour free Claude usage reset (Settings → Usage, before Dec 10, 2:00 PM PT): https://clau.de/reset\nGemini 4 Carbon, Google's announcement and pricing: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/\nClaude Whiteboards, Sheets and Data: https://claude.com/resources/articles/sheets-whiteboards-data\nClaude's supported regions policy (from Nov 12): https://www.anthropic.com/legal/supported-regions\nAnthropic's prompting best practices: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview\nThe Remote Labor Index leaderboard (real freelance jobs): https://labs.scale.com/leaderboard/rli\n\nMark Santos · Mark Studios: https://www.markstudios.com\nSimon Dziak · App369 — https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nArtificial Watch — https://www.artificialwatch.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com\n\nThumbnail photo, via Wikimedia Commons, cut out and edited:\nSundar Pichai: Lukasz Kobus, © European Union, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://commons.wikimedia.org/wiki/File:Sundar_Pichai_%282023%29_cropped_2.jpg"
   },
   {
@@ -1870,6 +2103,7 @@
    "published": "2026-11-12",
    "seconds": 25,
    "short": true,
+   "at": "2026-11-12T15:00:28Z",
    "description": "Settings, Usage, Reset. Available until December 10.\n\nFull episode: https://youtu.be/DrXlNDhhCgc\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1878,6 +2112,7 @@
    "published": "2026-11-11",
    "seconds": 44,
    "short": true,
+   "at": "2026-11-11T18:00:10Z",
    "description": "One page, one video, one booking button. Read the last line of the post.\n\nFull episode: https://youtu.be/123eSh5vNbU\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1886,6 +2121,7 @@
    "published": "2026-11-11",
    "seconds": 27,
    "short": true,
+   "at": "2026-11-11T19:30:20Z",
    "description": "Would Nvidia be fine without its founder?\n\nFull episode: https://youtu.be/gd1R-aPgmmA\n\n#AI #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -1894,6 +2130,7 @@
    "published": "2026-11-11",
    "seconds": 32,
    "short": true,
+   "at": "2026-11-11T00:00:10Z",
    "description": "Found inside someone else's app.\n\nFull episode: https://youtu.be/sOLQ0Vl8A50\n\n#AI #Claude #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -1902,6 +2139,7 @@
    "published": "2026-11-11",
    "seconds": 29,
    "short": true,
+   "at": "2026-11-11T22:30:37Z",
    "description": "These are Anthropic's own launch claims, not independently checked.\n\nFull episode: https://youtu.be/gd1R-aPgmmA\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1910,6 +2148,7 @@
    "published": "2026-11-11",
    "seconds": 41,
    "short": true,
+   "at": "2026-11-11T16:30:30Z",
    "description": "Where the new model is worth it, and where it isn't.\n\nFull episode: https://youtu.be/gd1R-aPgmmA\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1918,6 +2157,7 @@
    "published": "2026-11-11",
    "seconds": 56,
    "short": true,
+   "at": "2026-11-11T15:00:21Z",
    "description": "AI has a bad rep. Mark thinks it could save us.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1926,6 +2166,7 @@
    "published": "2026-11-11",
    "seconds": 30,
    "short": true,
+   "at": "2026-11-11T13:30:21Z",
    "description": "Information is going to zero, so be the experience.\n\nFull episode: https://youtu.be/gd1R-aPgmmA\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1934,6 +2175,7 @@
    "published": "2026-11-11",
    "seconds": 36,
    "short": true,
+   "at": "2026-11-11T01:30:07Z",
    "description": "Ask for what you want, more often than feels comfortable.\n\nFull episode: https://youtu.be/gd1R-aPgmmA\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1942,6 +2184,7 @@
    "published": "2026-11-10",
    "seconds": 28,
    "short": true,
+   "at": "2026-11-10T15:00:25Z",
    "description": "Mark on why slowing down AI has a cost.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1950,6 +2193,7 @@
    "published": "2026-11-10",
    "seconds": 42,
    "short": true,
+   "at": "2026-11-10T00:00:36Z",
    "description": "Someone made the same 25-second video with Claude four times, changing only the effort setting.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1958,6 +2202,7 @@
    "published": "2026-11-10",
    "seconds": 887,
    "short": false,
+   "at": "2026-11-10T13:27:55Z",
    "description": "💎 Claude Fable 5.2 is here + Nvidia loses $193B in a day + Fable vs Opus side by side\n🎁 FREE PDF: Fable 5.2 or Opus 5.5, which Claude to use for which job: https://broskitalk.com/episodes/4/#free\n📩 Get an email when new episodes drop: https://broskitalk.com/newsletter/\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\nEp. 10: The AI Cheated. Then It Did Physics: https://youtu.be/rww1Pg8g0So\nEp. 9: Gemini 4 Hydrogen vs Claude: https://youtu.be/-K1wm7nbHoM\n\nThanks for watching!\n0:00 Monday's AI news in 20 seconds\n0:20 Claude Fable 5.2 and Mythos 5.2\n4:13 Meta's Muse Ember\n5:00 Nvidia's rough Monday\n7:29 Google's new TPUs and the Senate's grid vote\n8:17 Fable 5.2's advice for YouTubers\n10:14 Fable 5.2 vs Opus 5.5, side by side\n12:39 Fable 5.2's #1 life hack\n\nFROM THIS EPISODE\nAnthropic's Claude Fable 5.2 and Mythos 5.2 announcement: https://www.anthropic.com/claude-fable-and-mythos-5-2\nWhich Claude model to use (Anthropic's comparison table): https://platform.claude.com/docs/en/models/overview\nMeta's Muse Ember: https://research.meta.ai/blog/muse-ember\n\"Saltline\", the first-person shooter Fable 5.2 built from one prompt (Felix Rieseberg): https://x.com/felixrieseberg/status/2119925633564463609\nTony's Fable 5.2 vs Opus 5.5 \"Cathedral of Ice\" test: https://x.com/EnvolDev/status/2119907318729245180\nRocket launch test by Bhavani: https://x.com/Bhavani_00007/status/2119902204320780676\nKayak game test by Ken Gray: https://x.com/KenGrayAI/status/2119986837917982821\nFable 5.2's advice to YouTubers for the next 10 years: https://x.com/yarslav/status/2119900604999016949\nFable 5.2 on the world's greatest life hack: https://x.com/PromptLLM/status/2119909505618280749\n\nPhoto of Jeff Bezos: U.S. Air Force (public domain). Senate floor video: U.S. Senate Committee on Environment and Public Works. Photo of Jensen Huang with a woman said to be Alice Huang: posted by @vivilinsv on X, not independently verified.\n\nMark Santos · Mark Studios: https://www.markstudios.com\nSimon Dziak · App369 — https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nArtificial Watch — https://www.artificialwatch.com\nBroski Talk — https://www.broskitalk.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com"
   },
   {
@@ -1966,6 +2211,7 @@
    "published": "2026-11-10",
    "seconds": 30,
    "short": true,
+   "at": "2026-11-10T16:30:15Z",
    "description": "Anthropic's new model, by the numbers. The speed figure is Anthropic's own claim.\n\nFull episode: https://youtu.be/gd1R-aPgmmA\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1974,6 +2220,7 @@
    "published": "2026-11-10",
    "seconds": 26,
    "short": true,
+   "at": "2026-11-10T19:30:04Z",
    "description": "Have you tried both? Tell us what you saw.\n\nFull episode: https://youtu.be/gd1R-aPgmmA\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1982,6 +2229,7 @@
    "published": "2026-11-10",
    "seconds": 25,
    "short": true,
+   "at": "2026-11-10T18:00:13Z",
    "description": "Six minutes to test it, twenty to merge it.\n\nFull episode: https://youtu.be/123eSh5vNbU\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -1990,6 +2238,7 @@
    "published": "2026-11-10",
    "seconds": 35,
    "short": true,
+   "at": "2026-11-10T22:30:08Z",
    "description": "The board's investigation, the stock, and the rest of the market.\n\nFull episode: https://youtu.be/gd1R-aPgmmA\n\n#AI #Nvidia #BroskiTalk #Shorts"
   },
   {
@@ -1998,6 +2247,7 @@
    "published": "2026-11-09",
    "seconds": 945,
    "short": false,
+   "at": "2026-11-09T15:00:20Z",
    "description": "💎 Nvidia's CEO and the alleged spy + a new Claude codename + the AI backlash\n🎁 FREE: every tool and link from this episode: https://broskitalk.com/episodes/3/#free\n📩 Get an email when new episodes drop: https://broskitalk.com/newsletter/\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\nEp. 10: The AI Cheated. Then It Did Physics: https://youtu.be/rww1Pg8g0So\nEp. 9: Gemini 4 Hydrogen vs Claude: https://youtu.be/-K1wm7nbHoM\n\nThanks for watching!\n0:00 Real scandal or smear?\n0:31 Nvidia's CEO and the alleged Chinese spy\n2:43 The next Claude is hiding in someone else's app\n4:55 The fine print on your Claude plan\n7:12 Lightning round: Apple, Starlink, robots, SpaceX, multiplayer\n11:20 Is the AI backlash right? Data centers vs golf courses\n\nFROM THIS EPISODE\nClaude Duet waitlist (Anthropic's proactive agent, research preview for Pro, Max and Ultra in the US): https://claude.com/product/claude-duet\nApple's Xcode plugin for Claude Code, in Anthropic's official plugin directory: https://github.com/anthropics/claude-plugins-official\nArtificialWatch, Mark's AI launch tracker (Fable 5.5 page): https://artificialwatch.com/model/fable-5-5\n\nMark Santos · Mark Studios: https://www.markstudios.com\nSimon Dziak · App369 — https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nArtificial Watch — https://www.artificialwatch.com\nBroski Talk — https://www.broskitalk.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com\n\nThumbnail photo, via Wikimedia Commons, cut out and edited:\nJensen Huang: Anders Eidesvik, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_010_%28cropped%29.jpg"
   },
   {
@@ -2006,6 +2256,7 @@
    "published": "2026-11-09",
    "seconds": 42,
    "short": true,
+   "at": "2026-11-09T21:00:01Z",
    "description": "Claude can now connect to your bank. Mark already did it with Claude Code.\n\nFull episode: https://youtu.be/9jrxLxHoIGg\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -2014,6 +2265,7 @@
    "published": "2026-11-09",
    "seconds": 55,
    "short": true,
+   "at": "2026-11-09T18:00:30Z",
    "description": "Every AI model is a pet puffle. 600,000 people watched it.\n\nFull episode: https://youtu.be/123eSh5vNbU\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -2022,6 +2274,7 @@
    "published": "2026-11-08",
    "seconds": 55,
    "short": true,
+   "at": "2026-11-08T21:00:29Z",
    "description": "Someone ranked every Claude effort level. Medium came out on top.\n\nFull episode: https://youtu.be/123eSh5vNbU\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -2030,6 +2283,7 @@
    "published": "2026-11-08",
    "seconds": 45,
    "short": true,
+   "at": "2026-11-08T18:00:09Z",
    "description": "The viral \"Elon on AI agents\" post. We checked the whole Grok 4 stream.\n\nFull episode: https://youtu.be/123eSh5vNbU\n\n#AI #Claude #BroskiTalk #Shorts"
   },
   {
@@ -2038,6 +2292,7 @@
    "published": "2026-11-08",
    "seconds": 991,
    "short": false,
+   "at": "2026-11-08T15:00:26Z",
    "description": "💎 The fake Elon quote + Claude's effort tier list + delete your website?\n🎁 FREE PDF: which Claude effort level to use, and when: https://broskitalk.com/episodes/2/#free\n📩 Get an email when new episodes drop: https://broskitalk.com/newsletter/\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\nEp. 10: The AI Cheated. Then It Did Physics: https://youtu.be/rww1Pg8g0So\nEp. 9: Gemini 4 Hydrogen vs Claude: https://youtu.be/-K1wm7nbHoM\n\nThanks for watching!\n0:00 Elon never said that\n1:01 The Elon quote that never happened\n5:19 Medium is S tier? Claude's effort tier list\n8:06 Why Claude finds new bugs every time\n10:04 Film yourself or stay broke: delete your website?\n13:36 Builder's corner: the $4,300 CI bill\n16:01 Fake or Real: the score\n\nFROM THIS EPISODE\nHow I made our CI 20x faster (steal this), Owen Gretzinger's 9-step guide. Give it to your coding agent and have it do the same to yours: https://x.com/owengretzinger/status/2116291924219060319\n\nMark Santos · Mark Studios: https://www.markstudios.com\nSimon Dziak · App369 — https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nArtificial Watch — https://www.artificialwatch.com\nBroski Talk — https://www.broskitalk.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com\n\nThumbnail photo, via Wikimedia Commons, cut out and edited:\nElon Musk: Cléverson Oliveira/Mcom (Ministério das Comunicações), CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), https://commons.wikimedia.org/wiki/File:Elon_Musk_2021.jpg"
   },
   {
@@ -2046,6 +2301,7 @@
    "published": "2026-11-07",
    "seconds": 1105,
    "short": false,
+   "at": "2026-11-07T11:47:14Z",
    "description": "💎 Claude's secret models + the AI assistant wars + the $681 AI video\n🎁 FREE PDF: the 12 agent skills from this episode: https://broskitalk.com/episodes/1/#free\n📩 Get an email when new episodes drop: https://broskitalk.com/newsletter/\n❤️ Inquiries: reach out to media@broskitalk.com.\n\nWho are Mark & Simon, and what is Broski Talk? ⤵️\n1. Mark grew his YouTube channel past 200K subscribers and runs Mark Studios, a video production studio that puts AI to work every day.\n2. Simon is the founder of App369 and has been on the other mic since the first Broski Talk episode in 2020.\n3. Together, they break down the AI, tech and business moves they're actually using, every week.\n\nWhat to watch next 🍿\nEp. 10: The AI Cheated. Then It Did Physics: https://youtu.be/rww1Pg8g0So\nEp. 9: Gemini 4 Hydrogen vs Claude: https://youtu.be/-K1wm7nbHoM\n\nThanks for watching!\n0:00 Which one cost $681?\n0:50 Claude's secret models (METR, AI building AI)\n3:09 Claude wants your wallet\n5:21 The AI assistant wars\n8:04 The AI backlash\n12:33 Free frontier models\n14:44 Builder's corner\n16:23 Predictions\n\nTHE 12 AGENT SKILLS (from Builder's corner)\n1. gstack by Garry Tan: your agent as CEO, tech lead, designer and QA: https://github.com/garrytan/gstack\n2. Superpowers: plan, test, debug and review like a senior engineer: https://github.com/obra/superpowers\n3. Taste Skill: better layouts, type and animation: https://github.com/Leonxlnx/taste-skill\n4. UI/UX Pro Max: palettes, font pairings and clean UI: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n5. Marketing Skills: copy, SEO, pricing and launches: https://github.com/coreyhaines31/marketingskills\n6. Last 30 Days: research reports from the last month of Reddit, X and more: https://github.com/mvanhorn/last30days-skill\n7. Frontend Slides: pitch decks you share as a link or PDF: https://github.com/zarazhangrui/frontend-slides\n8. No AI Slop: makes your writing sound human: https://github.com/petergyang/no-ai-slop\n9. Brag: launch and demo videos of what you built: https://github.com/latent-spaces/brag\n10. Claude for Legal: Anthropic's plugins for contracts and NDAs: https://github.com/anthropics/claude-for-legal\n11. Caveman: shorter replies, about 65% fewer tokens: https://github.com/JuliusBrussee/caveman\n12. Awesome Claude Skills: a curated list of even more: https://github.com/ComposioHQ/awesome-claude-skills\nList via Launch Llama: https://x.com/launch_llama/status/2118100994726773075\n\nMark Santos · Mark Studios: https://www.markstudios.com\nApp369 — https://www.app369.com\nWorkspace369 — https://www.workspace369.com\nArtificial Watch — https://www.artificialwatch.com\nBroski Talk — https://www.broskitalk.com\nSimon Dziak — https://www.simondziak.com\nMark Santos — https://www.marksantos.com\n\nThumbnail photo, via Wikimedia Commons, cut out and edited:\nDario Amodei: TechCrunch, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped_2%29.jpg"
   }
  ]
