@@ -45,6 +45,7 @@ export const SOCIAL = [
   { name: "YouTube", url: "https://www.youtube.com/@broskitalk", handle: "SUBSCRIBE" },
   { name: "Instagram", url: "https://www.instagram.com/broskitalk/", handle: "@BROSKITALK" },
   { name: "TikTok", url: "https://www.tiktok.com/@broskitalkpod", handle: "@BROSKITALKPOD" },
+  { name: "X", url: "https://x.com/BroskiTalk", handle: "@BROSKITALK" },
 ];
 
 /** A resized copy of a YouTube image through Netlify's image CDN. */

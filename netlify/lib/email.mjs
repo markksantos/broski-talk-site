@@ -26,7 +26,7 @@ export function episodeEmail(e) {
   </td></tr>
   <tr><td style="padding:22px 28px 30px;font-size:15px;line-height:1.5;color:#333;">See you in the comments,<br><strong>Mark &amp; Simon</strong></td></tr>
   <tr><td style="padding:18px 28px;border-top:1px solid #eee;font-size:12px;line-height:1.5;color:#888;">You're getting this because you signed up at broskitalk.com for new Broski Talk episodes.
-    <a href="https://www.youtube.com/@broskitalk" style="color:#888;">YouTube</a> · <a href="https://www.instagram.com/broskitalk/" style="color:#888;">Instagram</a> · <a href="https://www.tiktok.com/@broskitalkpod" style="color:#888;">TikTok</a></td></tr>
+    <a href="https://www.youtube.com/@broskitalk" style="color:#888;">YouTube</a> · <a href="https://www.instagram.com/broskitalk/" style="color:#888;">Instagram</a> · <a href="https://www.tiktok.com/@broskitalkpod" style="color:#888;">TikTok</a> · <a href="https://x.com/BroskiTalk" style="color:#888;">X</a></td></tr>
 </table></td></tr></table></body></html>`;
   return { subject, body, name: `Broski Talk Ep ${e.num}: ${e.cleanTitle}` };
 }

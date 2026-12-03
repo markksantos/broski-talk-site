@@ -9,6 +9,7 @@ const FOLLOW = [
   ["YouTube", "https://www.youtube.com/@broskitalk"],
   ["Instagram", "https://www.instagram.com/broskitalk/"],
   ["TikTok", "https://www.tiktok.com/@broskitalkpod"],
+  ["X", "https://x.com/BroskiTalk"],
 ];
 const yt = (id, t) => `https://www.youtube.com/watch?v=${id}${t ? `&t=${t}s` : ""}`;
 const epLabel = (e) => `Ep ${e.num}: ${e.cleanTitle}`;

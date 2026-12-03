@@ -51,6 +51,7 @@ npx netlify-cli functions:invoke watch-channel
 - YouTube: https://www.youtube.com/@broskitalk (channel `UCplomLxmgUD4iFI3dqj_OGQ`)
 - Instagram: https://www.instagram.com/broskitalk/
 - TikTok: https://www.tiktok.com/@broskitalkpod
+- X: https://x.com/BroskiTalk
 
 Spotify and Apple Podcasts were removed on 2026-11-10; the show is on YouTube only.
 
