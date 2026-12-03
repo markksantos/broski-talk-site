@@ -3,10 +3,10 @@
 
 import { SITE, CHANNEL, esc, clock, niceDate, thumb, thumbShort } from "./show.mjs";
 import transcripts from "../data/transcripts.json" with { type: "json" };
-// Transcripts are published only for episodes whose captions a person has corrected (Google: don't publish raw,
-// uncorrected speech-to-text). On 2026-12-01 the uploaded captions still read "Chachapiti", "Clod Code" and doubled
-// words, so the list is empty; add an episode's video id here once its transcripts.json entry is cleaned.
-const TRANSCRIPT_READY = new Set([]);
+// Transcripts come from our own Whisper pass on each final cut, with names corrected against the episode's run of show
+// and speakers matched to each host's mic track. YouTube's captions are never used (they read "Chachapiti", "Clod Code").
+// An episode shows its transcript only once its entry in transcripts.json has been through that check.
+const TRANSCRIPT_READY = new Set(Object.keys(transcripts));
 
 const HOST_IDS = [{ "@id": `${SITE}/#mark` }, { "@id": `${SITE}/#simon` }];
 // uploadDate needs a time zone (Google video docs, checked 2026-12-01): the exact YouTube publish time when known.
@@ -30,13 +30,13 @@ function transcriptSection(e) {
   if (!paras || !paras.length) return "";
   const chs = e.chapters.length ? e.chapters : [{ t: 0, title: "" }];
   const groups = chs.map((c, i) => ({ c, i, ps: paras.filter(([t]) => t >= c.t && (i === chs.length - 1 || t < chs[i + 1].t)) })).filter((g) => g.ps.length);
-  const words = paras.reduce((n, [, x]) => n + x.split(/\s+/).length, 0);
+  const words = paras.reduce((n, p) => n + p.at(-1).split(/\s+/).length, 0);
   return `<section class="block transcript" aria-labelledby="tr-h"><div class="wrap">
     <h2 id="tr-h">Transcript of episode ${e.num}</h2>
-    <p class="lede-sm">The words from the episode's published captions, about ${(Math.round(words / 100) * 100).toLocaleString("en-US")} words, under its chapters.</p>
+    <p class="lede-sm">Everything Mark and Simon say in the episode, about ${(Math.round(words / 100) * 100).toLocaleString("en-US")} words, under its chapters.</p>
     <details><summary>Read the full transcript</summary>
     ${groups.map((g) => `${g.c.title ? `<h3 id="t-${g.i + 1}"><a href="https://www.youtube.com/watch?v=${e.id}&amp;t=${g.c.t}s" target="_blank" rel="noopener">${esc(g.c.ts || "0:00")}</a> ${esc(g.c.title)}</h3>` : ""}
-      ${g.ps.map(([, x]) => `<p>${esc(x)}</p>`).join("\n      ")}`).join("\n    ")}
+      ${g.ps.map((p) => `<p>${p.length > 2 ? `<b>${esc(p[1])}:</b> ` : ""}${esc(p.at(-1))}</p>`).join("\n      ")}`).join("\n    ")}
     </details>
   </div></section>`;
 }
